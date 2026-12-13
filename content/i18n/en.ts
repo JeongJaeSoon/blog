@@ -113,7 +113,7 @@ export const en: Dictionary = {
           summary:
             'As a concurrent assignment, planned and built PoCs and MVPs for a new product that applied LLMs and generative AI to real-estate B2B workflows.',
           highlights: [
-            'Led technical experiments through practical product validation in a team of eight',
+            'Led technical experiments through practical product validation',
             'Improved features and product quality based on user feedback',
           ],
         },
