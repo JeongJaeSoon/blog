@@ -184,7 +184,7 @@ export const ja: Dictionary = {
   community: {
     jtcl: {
       name: 'Japan Tech Career Lab（JTCL）',
-      role: '運営',
+      role: '副運営者',
       description: '日本のIT企業で働く韓国人のコミュニティ（メンバー1,100人以上）。Slackコミュニティとオフラインミートアップを運営',
     },
   },
