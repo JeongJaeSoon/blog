@@ -157,7 +157,6 @@ export const ja: Dictionary = {
       'OpenSearch Full-Indexing：予期せぬ挑戦とその解決策',
     'qiita-bash-claude-code':
       'Qiita Bash「キミたちはClaude Codeをどう使いこなす？」LT 登壇資料',
-    'stech-fes-2025': 'STECH FES 2025',
   },
   projects: {
     'agent-guard':
