@@ -38,7 +38,7 @@ export const ko: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: '일본 도쿄 — 대구 출신',
     about: [
-      '전사의 AI-Native 전환을 위한 기반과 활용 문화를 만드는 AI 플랫폼 엔지니어입니다. 사내 AI 워크플로우 기반(n8n)과 컨텍스트 기반(BigQuery·Vector DB를 활용한 RAG/MCP 파이프라인)을 구축·운영하고, Claude Code·Codex·Devin 등 AI 개발 도구를 안전하게 도입할 수 있도록 기술적 가드레일과 가이드라인을 마련합니다. 각 부문의 업무를 함께 분석해 AI 워크플로우와 Agent를 설계하고, 쇼케이스·핸즈온·문서화를 통해 조직 전반의 AI 활용을 확산시키는 역할을 맡고 있습니다.',
+      '전사의 AI-Native 전환을 위한 기반과 활용 문화를 만드는 AI 플랫폼 엔지니어입니다. 전사 LLM 게이트웨이와 원격 MCP 게이트웨이를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 메인테이너로서 관리하며, Claude를 비롯한 생성 AI 도구의 전사 도입과 거버넌스를 맡고 있습니다. 사내 AI 워크플로우 기반(n8n)과 RAG/MCP용 컨텍스트 파이프라인도 정비하고, 각 부문의 업무에 맞춘 AI 워크플로우·Agent 설계부터 핸즈온·문서화를 통한 사내 확산까지 리드합니다.',
       '그전에는 freee에서 채권·청구서 프로덕트를 엔드투엔드로 개발했고, 그보다 앞서 LIFULL에서는 부동산 데이터 검색·열람 웹 애플리케이션을 개발·운영하며 Generative AI·LLM을 활용한 B2B 업무 효율화 PoC와 MVP까지 기획·개발했습니다. 제품을 실제로 운영하고 AI 기술을 비즈니스 가치로 검증해 온 경험이 플랫폼 업무의 기반입니다. 운영할 수 없는 기능은 완성된 것이 아닙니다.',
     ],
   },
@@ -52,13 +52,15 @@ export const ko: Dictionary = {
           title: 'AI 플랫폼 엔지니어링',
           position: '시니어 AI 플랫폼 엔지니어, 테크 리드',
           summary:
-            '전사의 AI-Native 전환을 위해 사내 워크플로우·컨텍스트 기반·AI 도구의 안전한 도입을 지원하는 플랫폼 엔지니어링을 맡고 있습니다.',
+            '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·거버넌스·교육을 맡고 있습니다.',
           highlights: [
-            '사내 AI 워크플로우 기반(n8n)의 셀프호스트 운영과 Enterprise 확장, 커스텀 노드 개발',
-            'BigQuery·Vector DB를 활용해 RAG/MCP에 연결되는 컨텍스트 데이터 파이프라인 설계·구축',
-            'Claude Code, Codex, Devin 등 AI 개발 도구의 안전한 사용을 위한 기술적 가드레일·가이드라인 수립',
+            '전사 LLM 게이트웨이(Claude·OpenAI·Amazon Bedrock) 개발·운영: Claude Code·Codex 패스스루, 사용자별 레이트 리밋과 월간 사용 한도, 사용량·비용 가시화, OpenTelemetry 트레이싱',
+            '원격 MCP 게이트웨이 설계·개발·운영: OAuth 2.1과 외부 서비스 위임 인가, 외부 서비스 MCP 연동 확대, 개인정보 필터와 감사 로그, Datadog 모니터·SLO 운영',
+            'freee 공식 OSS「freee-mcp」메인테이너: 개인 개발 도구를 회사 OSS로 전환하기 위한 법무·지식재산 조율, Streamable HTTP 기반 원격 MCP화, 스테이트리스화를 통한 멀티 Pod 대응',
+            'Claude 샌드박스 검증부터 Enterprise 플랜까지 전사 도입: ID 관리와 연동한 계정 동기화, 예산·사용량 공개와 관리, Claude Code·Codex·Devin 등의 사용 승인 기준·가이드라인과 기술적 가드레일',
+            '사내 AI 워크플로우 기반(n8n)과 셀프호스트 Langfuse 기반 LLM 관측성 플랫폼 구축·운영, BigQuery·Vector DB를 활용한 RAG/MCP용 컨텍스트 데이터 파이프라인 정비',
             '각 부문 업무 분석, AI 워크플로우·Agent 설계, 쇼케이스부터 검증·전사 확산까지 리드',
-            '핸즈온·스터디·문서와 교재를 통한 AI 리터러시 향상 및 자율적 활용 지원',
+            '오피스 아워·핸즈온·가이드라인으로 엔지니어와 비엔지니어의 생성 AI 활용 지원. 사외에서는 기술 행사 발표·운영, 타사 합동 AI 활용 스터디 기획·모더레이션',
           ],
         },
         'ai-driven-dev': {
@@ -68,8 +70,10 @@ export const ko: Dictionary = {
             '600명 이상의 엔지니어와 약 400명 규모의 PdM·ApD가 AI 개발 도구를 실제 업무에 활용할 수 있도록 기반과 지원 체계를 만들었습니다.',
           highlights: [
             '도구 평가부터 전사 도입까지 — 샌드박스 파일럿에서 엔터프라이즈 운영으로',
-            'Python LLM Proxy, 내부 지식 Vector Embeddings, Go Local·Remote MCP를 활용한 사내 AI 개발 기반 구축',
-            '사용 가이드라인과 접근 권한을 정비하고, 1on1·핸즈온·후속 지원으로 도입 확산',
+            '사내 첫 MCP 서버 개발·운영, Python 기반 LLM 게이트웨이 구축, 사내 지식을 검색하는 RAG 기반(Vector Embeddings) 구축',
+            'Go 기반 로컬·원격 MCP 개발과 원격 MCP 파일럿 운영·문서화·확산 판단',
+            'AI 도구 사용 가능 범위와 가이드라인, 에이전트 도구 실행 승인 구조, AI 코드 리뷰 운영 설계',
+            '1on1·핸즈온·도입 후 팔로업을 통한 정착 지원',
           ],
         },
         'accounting-db': {
@@ -86,12 +90,14 @@ export const ko: Dictionary = {
           title: '채권·청구서 (債権・請求書)',
           position: '소프트웨어 엔지니어, 테크 리드',
           summary:
-            '청구서 프로덕트에서 프로덕트 엔지니어링을 담당했고, 이후 프로젝트 오너십과 TL 업무를 맡았습니다.',
+            '청구서 작성·발송 서비스의 기능 개발과 운영을 맡았습니다. 기능 개발과 운영을 나누지 않고 출시 후 모니터링·장애 대응까지 담당했고, 일부 프로젝트에서는 오너·TL을 맡았습니다.',
           highlights: [
-            '요건 정의, 설계, QA, 운영 준비까지 기능 개발을 엔드투엔드로 담당',
-            '대용량 데이터와 DB 성능 개선: 쿼리·인덱스·Replica DB 최적화, OOM·DB 부하·온라인 스키마 변경 대응',
-            '인프라 마이그레이션, CI/CD, Datadog 기반 옵저버빌리티',
-            '팀이 직접 출시한 것을 스스로 운영할 수 있도록 온보딩과 런북 정비',
+            '요건 정의부터 QA·운영 준비까지 엔드투엔드 기능 개발: 메일 발송 이력, Public API 확장, 플랜별 기능 제어, 커스텀 임포트, 일괄 취소 비동기화 등',
+            '메일 발송 기능 부정 이용 대책(레이트 리밋, 로그·알림, 인증·인가, 모니터링), Datadog·Bugsnag 모니터링, OpenSearch 도입',
+            '대용량 데이터와 DB 성능 개선: 쿼리·인덱스·Replica DB 최적화, ID 컬럼 bigint 마이그레이션, OOM·DB 부하·온라인 스키마 변경 대응',
+            'Pub/Sub 이벤트 전달 지연과 순서 보장 개선, Cloud Functions 2세대 이전을 포함한 인프라 마이그레이션, CI/CD 개선',
+            '배포 절차서, 리뷰 운영, 감사용 증적, 온보딩과 런북 정비',
+            '공통 기반 팀, 디자이너, 회계·판매 팀과 책임 범위·사양 조율',
           ],
         },
       },
@@ -105,9 +111,9 @@ export const ko: Dictionary = {
           title: '생성 AI 프로덕트 개발실 · 프로덕트 개발 유닛',
           position: '애플리케이션 엔지니어',
           summary:
-            'LLM과 생성 AI를 활용해 부동산 B2B 업무 효율화를 위한 PoC와 MVP를 기획·개발했습니다.',
+            '겸무로 LLM과 생성 AI를 활용해 부동산 B2B 업무를 효율화하는 신규 프로덕트의 PoC와 MVP를 기획·개발했습니다.',
           highlights: [
-            '기술 실험부터 실제 제품 검증까지 주도',
+            '8명 팀에서 기술 검증부터 실제 제품 가치 검증까지 주도',
             '사용자 피드백을 바탕으로 기능 개선과 제품 고도화',
           ],
         },
@@ -115,10 +121,13 @@ export const ko: Dictionary = {
           title: '프로덕트 엔지니어링 3부 · 개발 1그룹',
           position: '애플리케이션 엔지니어',
           summary:
-            '부동산 매물의 아카이브 데이터를 관리하고 검색·열람하는 웹 애플리케이션을 개발·운영했습니다.',
+            '「LIFULL HOME\'S」의 부동산 아카이브 영역에서 매물 아카이브 데이터를 검색·열람하는 웹 애플리케이션을 개발·운영했습니다.',
           highlights: [
-            '데이터베이스 설계를 포함한 시스템 전반 담당',
-            '클라우드 인프라 구성과 운영',
+            '약 265만 동의 건물 상세 페이지 기능 개발: 이미지 목록, 주변 매물 리뷰, 모집 중 매물 우선 표시, 타사 리뷰 제휴 게재(수집 배치와 DB 설계 포함)',
+            'Redis 2.x→6.2 EOL 대응(ElastiCache 4개 클러스터 무중단 업데이트), 이미지 서버 취약점 무중단 대응',
+            'Unit Test 확충(커버리지 3%→30%)과 사내 도구 CI 도입',
+            '신규 시스템 이전 기술 검증과 부동산 아카이브 개편(Ruby on Rails, Kubernetes, OpenTelemetry, Prometheus)',
+            '기술 블로그 집필, 사내 YouTube 채널 개설·운영, PR 자동화 등 개발 효율화',
           ],
         },
       },
@@ -151,11 +160,12 @@ export const ko: Dictionary = {
   projects: {
     'agent-guard':
       'AI 코딩 에이전트, Git 훅, CI를 위한 실시간 시크릿 유출 방지 가드레일.',
-    kollegium: '팀 채팅에서 동작하는 AI 팀메이트를 위한 오픈소스 런타임 프레임워크.',
+    'freee-mcp':
+      'freee 회계·인사노무·청구서 등 freee API를 AI 에이전트에서 다룰 수 있게 하는 freee 공식 MCP 서버와 Agent Skills(메인테이너).',
+    werft:
+      'AI 에이전트를 자사 인프라에서 정의하고 실행하는 플랫폼. Claude Agent SDK 세션을 격리된 worker에서 실행하고 HTTP API·승인·체크포인트 복구로 제어한다(source-available).',
     'terraform-provider-claude-enterprise':
       'Claude Enterprise의 멤버별 지출 한도를 관리하는 커뮤니티 Terraform 프로바이더.',
-    relay: 'Claude Code를 위한 개인용 멀티 에이전트 오케스트레이터.',
-    mux: '인터랙티브 TUI를 갖춘 tmux 세션 매니저.',
   },
   education: {
     yeungjin: {
@@ -180,6 +190,8 @@ export const ko: Dictionary = {
         'OpenSearch',
         '에이전트 거버넌스',
         'Langfuse',
+        'LiteLLM',
+        'Claude Agent SDK',
         'n8n',
         'Claude Enterprise 운영',
       ],
@@ -190,7 +202,7 @@ export const ko: Dictionary = {
     },
     {
       group: '인프라',
-      items: ['AWS', 'Kubernetes', 'Terraform', 'Datadog', 'GitHub Actions', 'CI/CD'],
+      items: ['AWS', 'Google Cloud', 'Kubernetes', 'Terraform', 'Datadog', 'OpenTelemetry', 'GitHub Actions', 'CI/CD'],
     },
     {
       group: '사용 언어',

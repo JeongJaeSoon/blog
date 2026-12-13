@@ -109,24 +109,19 @@ export const projects: Project[] = [
     stars: 24,
   },
   {
-    id: 'kollegium',
-    href: 'https://github.com/JeongJaeSoon/kollegium',
-    stack: ['TypeScript', 'Slack'],
+    id: 'freee-mcp',
+    href: 'https://github.com/freee/freee-mcp',
+    stack: ['TypeScript', 'MCP', 'OAuth 2.0', 'Bun'],
+  },
+  {
+    id: 'werft',
+    href: 'https://github.com/JeongJaeSoon/werft',
+    stack: ['TypeScript', 'Bun', 'Claude Agent SDK', 'PostgreSQL', 'Kubernetes'],
   },
   {
     id: 'terraform-provider-claude-enterprise',
     href: 'https://github.com/JeongJaeSoon/terraform-provider-claude-enterprise',
     stack: ['Go', 'Terraform'],
-  },
-  {
-    id: 'relay',
-    href: 'https://github.com/JeongJaeSoon/relay',
-    stack: ['TypeScript'],
-  },
-  {
-    id: 'mux',
-    href: 'https://github.com/JeongJaeSoon/mux',
-    stack: ['Go'],
   },
 ]
 

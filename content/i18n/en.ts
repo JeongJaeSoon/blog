@@ -38,7 +38,7 @@ export const en: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: 'Tokyo, Japan — from Daegu, Korea',
     about: [
-      'I build the foundation and enablement for freee’s company-wide transition to an AI-native organisation. I operate an internal AI workflow platform (n8n), build context pipelines with BigQuery and vector databases for RAG/MCP, and establish technical guardrails and guidelines for safely adopting tools such as Claude Code, Codex, and Devin. I also work with each department to design AI workflows and agents, then spread what works through showcases, hands-on sessions, and documentation.',
+      'I build the foundation and enablement for freee’s company-wide transition to an AI-native organisation. I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
       'Before that, I delivered the receivables and invoicing product at freee end to end. Earlier at LIFULL, I built and operated a web application for searching and viewing archived real-estate listing data, then led PoCs and MVPs applying generative AI and LLMs to improve B2B real-estate operations. That experience of operating real products and validating AI against business value is the foundation I bring to platform work. A feature is not done until it is operable.',
     ],
   },
@@ -52,13 +52,15 @@ export const en: Dictionary = {
           title: 'AI Platform Engineering',
           position: 'Senior AI Platform Engineer, Tech Lead',
           summary:
-            'Platform engineering for freee’s AI-native transition: internal workflows, context infrastructure, and safe AI-tool adoption.',
+            'Designs, builds, and operates the shared foundation that lets every employee and every development team use generative AI safely, and leads tool adoption, governance, and education.',
           highlights: [
-            'Self-hosted operation and enterprise expansion of the internal n8n-based AI workflow platform, including custom nodes',
-            'Context-aware data pipelines with BigQuery and vector databases for RAG and MCP integration',
-            'Technical guardrails and guidelines for safely using AI development tools such as Claude Code, Codex, and Devin',
+            'Company-wide LLM gateway (Claude, OpenAI, Amazon Bedrock): Claude Code and Codex pass-through, per-user rate limits and monthly caps, usage and cost dashboards, and OpenTelemetry tracing',
+            'Remote MCP gateway: OAuth 2.1 and delegated authorization to external services, wider MCP integration with external services, PII filtering and audit logs, and Datadog monitors and SLOs',
+            'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support',
+            'Company-wide Claude rollout from sandbox trial to the Enterprise plan: account sync with identity management, published per-channel budgets and usage, and approval criteria, guidelines, and technical guardrails for tools such as Claude Code, Codex, and Devin',
+            'Built and operate the internal AI workflow platform (n8n) and a self-hosted Langfuse for LLM observability, plus context data pipelines with BigQuery and vector databases for RAG and MCP',
             'Department discovery, AI workflow and agent design, and leadership from showcase through validation and company-wide rollout',
-            'AI literacy and self-sufficiency through hands-on sessions, study groups, documentation, and learning materials',
+            'Office hours, hands-on sessions, and guidelines for engineers and non-engineers; outside the company, talks and event organising, and a cross-company AI study group',
           ],
         },
         'ai-driven-dev': {
@@ -68,8 +70,10 @@ export const en: Dictionary = {
             'Built the foundation and enablement for more than 600 engineers and roughly 400 product managers and applied product developers to use AI tooling in their work.',
           highlights: [
             'Tool evaluation and company-wide rollout, from sandbox pilot to enterprise operation',
-            'Internal AI development foundations with a Python LLM proxy, internal-knowledge vector embeddings, and Go local/remote MCP',
-            'Access controls and usage guidelines, followed by 1:1 support, hands-on sessions, and rollout follow-up',
+            'Built and ran the company’s first MCP server, launched the Python LLM gateway, and built a RAG service over internal knowledge with vector embeddings',
+            'Local and remote MCP in Go, with the remote MCP pilot, documentation, and the rollout decision',
+            'Rules on which AI tools may be used, approval of agent tool execution, and the operating design for AI code review',
+            '1:1 support, hands-on sessions, and rollout follow-up',
           ],
         },
         'accounting-db': {
@@ -86,12 +90,14 @@ export const en: Dictionary = {
           title: 'Receivables & Invoicing (債権・請求書)',
           position: 'Software Engineer, Tech Lead',
           summary:
-            'Product engineering, then project ownership and TL work on the invoicing product.',
+            'Built and ran the invoice creation and delivery service, owning features from release through monitoring and incident response; project owner and TL on some projects.',
           highlights: [
-            'Feature delivery end to end — requirements, design, QA, and operational readiness',
-            'Large-volume data and DB performance work: query, indexing, and replica-DB optimization; OOM, DB load, and online schema changes',
-            'Infrastructure migration, CI/CD, and observability with Datadog',
-            'Onboarding and runbooks so the team could run what it shipped',
+            'Feature delivery end to end, from requirements through QA and operational readiness: email delivery history, Public API extensions, plan-based feature gating, custom import, and asynchronous bulk cancellation',
+            'Countermeasures against abuse of email delivery (rate limits, logging and alerts, authentication and authorization, monitoring), monitoring with Datadog and Bugsnag, and introducing OpenSearch',
+            'Large-volume data and DB performance work: query, indexing, and replica-DB optimization, migrating ID columns to bigint, and handling OOM, DB load, and online schema changes',
+            'Improved Pub/Sub event latency and ordering, infrastructure migration including Cloud Functions 2nd gen, and CI/CD improvements',
+            'Deployment runbooks, review practices, audit evidence, onboarding, and runbooks so the team could run what it shipped',
+            'Agreed responsibilities and specs with the shared platform team, designers, and the accounting and sales teams',
           ],
         },
       },
@@ -105,9 +111,9 @@ export const en: Dictionary = {
           title: 'Generative AI Product Development Office · Product Development Unit',
           position: 'Application Engineer',
           summary:
-            'Planned and built PoCs and MVPs that applied LLMs and generative AI to improve real-estate B2B workflows.',
+            'As a concurrent assignment, planned and built PoCs and MVPs for a new product that applied LLMs and generative AI to real-estate B2B workflows.',
           highlights: [
-            'Led technical experiments through practical product validation',
+            'Led technical experiments through practical product validation in a team of eight',
             'Improved features and product quality based on user feedback',
           ],
         },
@@ -115,10 +121,13 @@ export const en: Dictionary = {
           title: 'Product Engineering Department 3 Unit · Development 1 Group',
           position: 'Application Engineer',
           summary:
-            'Developed and operated a web application for managing, searching, and viewing archived property-listing data.',
+            'Developed and operated the web application for searching and viewing archived property-listing data in the real-estate archive area of LIFULL HOME’S.',
           highlights: [
-            'Owned the system end to end, including database design',
-            'Built and operated the supporting cloud infrastructure',
+            'Features on building detail pages covering about 2.65 million buildings: image listings, nearby-property reviews, prioritising listings that are on the market, and syndicated third-party reviews (including the import batch and DB design)',
+            'Redis EOL upgrade from 2.x to 6.2 (four ElastiCache clusters with no downtime) and a zero-downtime fix for an image-server vulnerability',
+            'Expanded unit tests (coverage from 3% to 30%) and introduced CI to an internal tool',
+            'Technical validation for a new platform and the rebuild of the real-estate archive (Ruby on Rails, Kubernetes, OpenTelemetry, Prometheus)',
+            'Engineering blog posts, launching and running an internal YouTube channel, and developer-productivity work such as PR automation',
           ],
         },
       },
@@ -151,11 +160,12 @@ export const en: Dictionary = {
   projects: {
     'agent-guard':
       'Real-time secret-leak guardrails for AI coding agents, Git hooks, and CI.',
-    kollegium: 'Open-source runtime framework for AI teammates in team chat.',
+    'freee-mcp':
+      'freee’s official MCP server and Agent Skills for using freee APIs such as accounting, HR and payroll, and invoicing from AI agents (maintainer).',
+    werft:
+      'Platform for defining and running AI agents on your own infrastructure: runs Claude Agent SDK sessions in isolated workers and controls them through an HTTP API, approvals, and checkpoint recovery (source-available).',
     'terraform-provider-claude-enterprise':
       'Community Terraform provider for Claude Enterprise per-member spend limits.',
-    relay: 'Personal multi-agent orchestrator for Claude Code.',
-    mux: 'tmux session manager with an interactive TUI.',
   },
   education: {
     yeungjin: {
@@ -180,6 +190,8 @@ export const en: Dictionary = {
         'OpenSearch',
         'Agent governance',
         'Langfuse',
+        'LiteLLM',
+        'Claude Agent SDK',
         'n8n',
         'Claude Enterprise operations',
       ],
@@ -190,7 +202,7 @@ export const en: Dictionary = {
     },
     {
       group: 'Infrastructure',
-      items: ['AWS', 'Kubernetes', 'Terraform', 'Datadog', 'GitHub Actions', 'CI/CD'],
+      items: ['AWS', 'Google Cloud', 'Kubernetes', 'Terraform', 'Datadog', 'OpenTelemetry', 'GitHub Actions', 'CI/CD'],
     },
     {
       group: 'Spoken',
