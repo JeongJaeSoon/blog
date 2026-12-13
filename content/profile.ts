@@ -283,6 +283,15 @@ export const publications: Publication[] = [
  * a *share* embed. Create one at wakatime.com → Settings → Embeddable Charts,
  * then drop the `.svg` URLs here. Leave the array empty to hide the section.
  */
+export type Community = {
+  /** Key into `dictionary.community`, where the name and role are translated. */
+  id: string
+  href?: string
+}
+
+/** Communities you help run. Member counts must match a public source. */
+export const community: Community[] = [{ id: 'jtcl' }]
+
 export const codingStats: { title: string; svg: string }[] = [
   // { title: 'Languages · last 30 days', svg: 'https://wakatime.com/share/@you/xxxx.svg' },
 ]

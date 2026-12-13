@@ -18,6 +18,7 @@ export const en: Dictionary = {
     writing: 'Writing',
     publications: 'Published elsewhere',
     talks: 'Talks',
+    community: 'Community',
     codingActivity: 'Coding activity',
   },
   ui: {
@@ -178,6 +179,13 @@ export const en: Dictionary = {
       school: 'Korea Cyber University (고려사이버대학교)',
       degree: 'Bachelor’s degree · Computer Engineering',
       note: 'Graduated',
+    },
+  },
+  community: {
+    jtcl: {
+      name: 'Japan Tech Career Lab (JTCL)',
+      role: 'Organizer',
+      description: 'Community of Korean tech professionals working in Japan (1,100+ members). Runs the Slack community and offline meetups.',
     },
   },
   skills: [

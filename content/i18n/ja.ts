@@ -18,6 +18,7 @@ export const ja: Dictionary = {
     writing: '記事',
     publications: '寄稿記事',
     talks: '登壇',
+    community: 'コミュニティ',
     codingActivity: 'コーディング活動',
   },
   ui: {
@@ -178,6 +179,13 @@ export const ja: Dictionary = {
       school: '高麗サイバー大学校',
       degree: '学士 · コンピュータ工学',
       note: '卒業',
+    },
+  },
+  community: {
+    jtcl: {
+      name: 'Japan Tech Career Lab（JTCL）',
+      role: '運営',
+      description: '日本のIT企業で働く韓国人のコミュニティ（メンバー1,100人以上）。Slackコミュニティとオフラインミートアップを運営',
     },
   },
   skills: [

@@ -37,6 +37,12 @@ export type EducationText = {
   note: string
 }
 
+export type CommunityText = {
+  name: string
+  role: string
+  description: string
+}
+
 export type SkillGroup = {
   group: string
   items: string[]
@@ -59,6 +65,7 @@ export type Dictionary = {
     writing: string
     publications: string
     talks: string
+    community: string
     codingActivity: string
   }
   ui: {
@@ -102,5 +109,7 @@ export type Dictionary = {
   /** Talk id → its title in this language. */
   talks: Record<string, string>
   education: Record<string, EducationText>
+  /** Community id → name, role and one-line description. */
+  community: Record<string, CommunityText>
   skills: SkillGroup[]
 }

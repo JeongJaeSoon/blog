@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import {
   codingStats,
+  community,
   education,
   experience,
   identity,
@@ -40,6 +41,7 @@ export default async function HomePage({ params }: Props) {
       <Skills t={t} />
       {talks.length > 0 && <Talks lang={lang} t={t} />}
       {publications.length > 0 && <Publications lang={lang} t={t} />}
+      {community.length > 0 && <Community t={t} />}
       {education.length > 0 && <Education lang={lang} t={t} />}
       {codingStats.length > 0 && <CodingStats t={t} />}
       {posts.length > 0 && <LatestPosts lang={lang} t={t} posts={posts} />}
@@ -365,6 +367,34 @@ function Skills({ t }: { t: Dictionary }) {
           </div>
         ))}
       </dl>
+    </Section>
+  )
+}
+
+function Community({ t }: { t: Dictionary }) {
+  return (
+    <Section title={t.sections.community}>
+      <ul className="space-y-3">
+        {community.map((item) => {
+          const text = t.community[item.id]
+          if (!text) return null
+          return (
+            <li key={item.id}>
+              <p className="text-sm">
+                {item.href ? (
+                  <a href={item.href} className="hover:text-accent">
+                    {text.name}
+                  </a>
+                ) : (
+                  text.name
+                )}
+                <span className="text-muted"> · {text.role}</span>
+              </p>
+              <p className="mt-0.5 text-sm text-muted">{text.description}</p>
+            </li>
+          )
+        })}
+      </ul>
     </Section>
   )
 }
