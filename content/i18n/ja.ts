@@ -56,11 +56,12 @@ export const ja: Dictionary = {
           highlights: [
             '全社向けLLMゲートウェイ（Claude・OpenAI・Amazon Bedrock）の開発・運用: Claude Code・Codexのパススルー、ユーザー別のレート制限と月次利用上限、利用量・コストの可視化、OpenTelemetryによるトレース',
             'リモートMCPゲートウェイの設計・開発・運用: OAuth 2.1と外部サービスへの委任認可、外部サービスとのMCP連携の拡大、個人情報フィルタと監査ログ、DatadogでのモニターとSLO運用',
-            'freee公式OSS「freee-mcp」のメンテナー: 個人開発のツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応',
+            'freee公式OSS「freee-mcp」のメンテナー: 個人開発のツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応、OAuthのセキュリティ強化と可観測性の改善',
             'Claudeのサンドボックス検証からEnterpriseプランまでの全社導入: ID管理と連携したアカウント同期、予算・利用量の公開と管理、Claude Code・Codex・Devinなどの利用承認基準・ガイドラインと技術的ガードレール',
             '社内AIワークフロー基盤（n8n）の構築・運用、Vector DBを活用したRAG・MCP向けコンテキストデータパイプラインの整備',
             '各部門の業務分析、AIワークフロー・Agentの設計、ショーケースから検証・全社展開までのリード',
             'Office Hour、ハンズオン、ガイドラインを通じたエンジニア・非エンジニアの生成AI活用支援。社外では技術イベントでの登壇・運営、他社合同のAI活用勉強会の企画・モデレーション',
+            '第1回 freee AI AWARDS 特別賞',
           ],
         },
         'ai-driven-dev': {
@@ -156,6 +157,7 @@ export const ja: Dictionary = {
       'OpenSearch Full-Indexing：予期せぬ挑戦とその解決策',
     'qiita-bash-claude-code':
       'Qiita Bash「キミたちはClaude Codeをどう使いこなす？」LT 登壇資料',
+    'stech-fes-2025': 'STECH FES 2025',
   },
   projects: {
     'agent-guard':

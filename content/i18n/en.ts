@@ -56,11 +56,12 @@ export const en: Dictionary = {
           highlights: [
             'Company-wide LLM gateway (Claude, OpenAI, Amazon Bedrock): Claude Code and Codex pass-through, per-user rate limits and monthly caps, usage and cost dashboards, and OpenTelemetry tracing',
             'Remote MCP gateway: OAuth 2.1 and delegated authorization to external services, wider MCP integration with external services, PII filtering and audit logs, and Datadog monitors and SLOs',
-            'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support',
+            'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
             'Company-wide Claude rollout from sandbox trial to the Enterprise plan: account sync with identity management, published per-channel budgets and usage, and approval criteria, guidelines, and technical guardrails for tools such as Claude Code, Codex, and Devin',
             'Built and operate the internal AI workflow platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
             'Department discovery, AI workflow and agent design, and leadership from showcase through validation and company-wide rollout',
             'Office hours, hands-on sessions, and guidelines for engineers and non-engineers; outside the company, talks and event organising, and a cross-company AI study group',
+            'Special Award, 1st freee AI AWARDS',
           ],
         },
         'ai-driven-dev': {
@@ -156,6 +157,7 @@ export const en: Dictionary = {
       'OpenSearch Full-Indexing — unexpected challenges and solutions',
     'qiita-bash-claude-code':
       'Qiita Bash lightning talk — how we actually use Claude Code',
+    'stech-fes-2025': 'STECH FES 2025',
   },
   projects: {
     'agent-guard':

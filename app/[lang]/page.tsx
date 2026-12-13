@@ -274,14 +274,18 @@ function Talks({ lang, t }: { lang: Locale; t: Dictionary }) {
           return (
             <li key={item.id} className="print-avoid-break">
               <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-x-4">
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="min-w-0 text-sm hover:text-accent"
-                >
-                  {translated || item.originalTitle}
-                </a>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="min-w-0 text-sm hover:text-accent"
+                  >
+                    {translated || item.originalTitle}
+                  </a>
+                ) : (
+                  <span className="min-w-0 text-sm">{translated || item.originalTitle}</span>
+                )}
                 <time
                   dateTime={item.date}
                   className="shrink-0 whitespace-nowrap font-mono text-xs text-faint"
@@ -294,7 +298,9 @@ function Talks({ lang, t }: { lang: Locale; t: Dictionary }) {
                   {item.originalTitle}
                 </p>
               )}
-              <p className="mt-1 font-mono text-xs text-faint">{item.event}</p>
+              {item.event !== (translated || item.originalTitle) && (
+                <p className="mt-1 font-mono text-xs text-faint">{item.event}</p>
+              )}
             </li>
           )
         })}

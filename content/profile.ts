@@ -152,7 +152,8 @@ export type Talk = {
   id: string
   /** Title in the language it was delivered in. */
   originalTitle: string
-  href: string
+  /** Slide deck. Omit when no public deck exists; the title then shows unlinked. */
+  href?: string
   /** Event it was given at — shown verbatim, not translated. */
   event: string
   /** `YYYY-MM-DD` or `YYYY-MM`, same precision rule as publications. */
@@ -194,6 +195,14 @@ export const talks: Talk[] = [
     event: 'Qiita Bash',
     // The date is in the event itself, not inferred.
     date: '2025-11-14',
+    lang: 'ja',
+  },
+  {
+    id: 'stech-fes-2025',
+    // No public deck, so this entry is listed by name only.
+    originalTitle: 'STECH FES 2025',
+    event: 'STECH FES 2025',
+    date: '2025-11-15',
     lang: 'ja',
   },
 ]
