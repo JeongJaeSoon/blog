@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import {
   codingStats,
+  community,
   education,
   experience,
   identity,
@@ -15,6 +16,7 @@ import { getDictionary, type Dictionary } from '@/content/i18n'
 import { isLocale, type Locale } from '@/lib/i18n'
 import { getAllPosts, type PostMeta } from '@/lib/posts'
 import { formatDate, month, period, publicationDate } from '@/lib/format'
+import { getStars } from '@/lib/github'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -39,6 +41,7 @@ export default async function HomePage({ params }: Props) {
       <Skills t={t} />
       {talks.length > 0 && <Talks lang={lang} t={t} />}
       {publications.length > 0 && <Publications lang={lang} t={t} />}
+      {community.length > 0 && <Community t={t} />}
       {education.length > 0 && <Education lang={lang} t={t} />}
       {codingStats.length > 0 && <CodingStats t={t} />}
       {posts.length > 0 && <LatestPosts lang={lang} t={t} posts={posts} />}
@@ -203,7 +206,11 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
   )
 }
 
-function Projects({ t }: { t: Dictionary }) {
+async function Projects({ t }: { t: Dictionary }) {
+  const stars = await Promise.all(
+    projects.map((project) => getStars(project.href, project.stars)),
+  )
+
   return (
     <Section
       title={t.sections.openSource}
@@ -219,7 +226,7 @@ function Projects({ t }: { t: Dictionary }) {
       }
     >
       <ul className="space-y-4">
-        {projects.map((project) => (
+        {projects.map((project, i) => (
           <li key={project.id} className="print-avoid-break">
             <div className="flex flex-wrap items-baseline gap-x-2.5">
               <a
@@ -230,8 +237,8 @@ function Projects({ t }: { t: Dictionary }) {
               >
                 {project.id}
               </a>
-              {project.stars !== undefined && (
-                <span className="font-mono text-xs text-faint">★ {project.stars}</span>
+              {stars[i] !== undefined && (
+                <span className="font-mono text-xs text-faint">★ {stars[i]}</span>
               )}
             </div>
             <p className="mt-1 text-sm text-muted">{t.projects[project.id]}</p>
@@ -269,14 +276,18 @@ function Talks({ lang, t }: { lang: Locale; t: Dictionary }) {
           return (
             <li key={item.id} className="print-avoid-break">
               <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-x-4">
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="min-w-0 text-sm hover:text-accent"
-                >
-                  {translated || item.originalTitle}
-                </a>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="min-w-0 text-sm hover:text-accent"
+                  >
+                    {translated || item.originalTitle}
+                  </a>
+                ) : (
+                  <span className="min-w-0 text-sm">{translated || item.originalTitle}</span>
+                )}
                 <time
                   dateTime={item.date}
                   className="shrink-0 whitespace-nowrap font-mono text-xs text-faint"
@@ -289,7 +300,9 @@ function Talks({ lang, t }: { lang: Locale; t: Dictionary }) {
                   {item.originalTitle}
                 </p>
               )}
-              <p className="mt-1 font-mono text-xs text-faint">{item.event}</p>
+              {item.event !== (translated || item.originalTitle) && (
+                <p className="mt-1 font-mono text-xs text-faint">{item.event}</p>
+              )}
             </li>
           )
         })}
@@ -354,6 +367,34 @@ function Skills({ t }: { t: Dictionary }) {
           </div>
         ))}
       </dl>
+    </Section>
+  )
+}
+
+function Community({ t }: { t: Dictionary }) {
+  return (
+    <Section title={t.sections.community}>
+      <ul className="space-y-3">
+        {community.map((item) => {
+          const text = t.community[item.id]
+          if (!text) return null
+          return (
+            <li key={item.id}>
+              <p className="text-sm">
+                {item.href ? (
+                  <a href={item.href} className="hover:text-accent">
+                    {text.name}
+                  </a>
+                ) : (
+                  text.name
+                )}
+                <span className="text-muted"> · {text.role}</span>
+              </p>
+              <p className="mt-0.5 text-sm text-muted">{text.description}</p>
+            </li>
+          )
+        })}
+      </ul>
     </Section>
   )
 }

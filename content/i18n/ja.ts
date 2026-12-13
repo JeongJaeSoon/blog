@@ -18,6 +18,7 @@ export const ja: Dictionary = {
     writing: '記事',
     publications: '寄稿記事',
     talks: '登壇',
+    community: 'コミュニティ',
     codingActivity: 'コーディング活動',
   },
   ui: {
@@ -38,7 +39,7 @@ export const ja: Dictionary = {
     org: 'freee株式会社 CAIO Office',
     locationLine: '東京 — 韓国・大邱出身',
     about: [
-      'freee全体のAI-Native化に向けた基盤づくりとイネーブルメントを担うAIプラットフォームエンジニアです。社内AIワークフロー基盤（n8n）の運用、BigQueryとVector DBを使ったRAG/MCP向けのコンテキストパイプラインの構築、Claude Code・Codex・DevinなどのAI開発ツールを安全に導入するための技術的ガードレールとガイドラインの整備を行っています。各部門の業務を分析してAIワークフローやAgentを設計し、ショーケース、ハンズオン、ドキュメントを通じて社内全体への展開もリードしています。',
+      'freee全体のAI-Native化に向けた基盤づくりとイネーブルメントを担うAIプラットフォームエンジニアです。全社向けLLMゲートウェイとリモートMCPゲートウェイの設計・開発・運用、freee公式OSS「freee-mcp」のメンテナンス、Claudeをはじめとする生成AIツールの全社導入とガバナンスを担当しています。社内AIワークフロー基盤（n8n）やRAG・MCP向けのコンテキストパイプラインも整備し、各部門の業務に合わせたAIワークフローやAgentの設計から、ハンズオンやドキュメントを通じた社内展開までをリードしています。',
       'それ以前はfreeeで債権・請求書プロダクトを要件から運用まで一気通貫で開発し、その前はLIFULLで不動産情報のアーカイブデータを検索・閲覧するWebアプリケーションを開発・運用しました。さらに、生成AI・LLMを活用した不動産B2B業務効率化のPoC・MVPも企画・開発しました。プロダクトを実際に運用し、AI技術をビジネス価値として検証してきた経験が、現在のプラットフォーム業務の基盤です。機能は運用できる状態になって初めて完成する。',
     ],
   },
@@ -52,13 +53,16 @@ export const ja: Dictionary = {
           title: 'AI Platform Engineering',
           position: 'シニアAIプラットフォームエンジニア、テックリード',
           summary:
-            'freeeのAI-Native化を支えるプラットフォームエンジニアリング。社内ワークフロー、コンテキスト基盤、AIツールの安全な導入を担当。',
+            '全社員・全開発組織が生成AIを安全に使えるようにするための共通基盤の設計・開発・運用と、生成AIツールの導入・ガバナンス・教育を担当。',
           highlights: [
-            '社内AIワークフロー基盤（n8n）のセルフホスト運用とEnterprise展開、カスタムノードの開発',
-            'BigQueryとVector DBを活用した、RAG・MCP連携のためのコンテキストデータパイプラインの設計・構築',
-            'Claude Code、Codex、DevinなどのAI開発ツールを安全に利用するための技術的ガードレールとガイドラインの整備',
+            '全社向けLLMゲートウェイ（Claude・OpenAI・Amazon Bedrock）の開発・運用: Claude Code・Codexのパススルー、ユーザー別のレート制限と月次利用上限、利用量・コストの可視化、OpenTelemetryによるトレース',
+            'リモートMCPゲートウェイの設計・開発・運用: OAuth 2.1と外部サービスへの委任認可、外部サービスとのMCP連携の拡大、個人情報フィルタと監査ログ、DatadogでのモニターとSLO運用',
+            'freee公式OSS「freee-mcp」のメンテナー: 個人開発のツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応、OAuthのセキュリティ強化と可観測性の改善',
+            'Claudeのサンドボックス検証からEnterpriseプランまでの全社導入: ID管理と連携したアカウント同期、予算・利用量の公開と管理、Claude Code・Codex・Devinなどの利用承認基準・ガイドラインと技術的ガードレール',
+            '社内AIワークフロー基盤（n8n）の構築・運用、Vector DBを活用したRAG・MCP向けコンテキストデータパイプラインの整備',
             '各部門の業務分析、AIワークフロー・Agentの設計、ショーケースから検証・全社展開までのリード',
-            'ハンズオン、勉強会、ドキュメント・教材を通じたAIリテラシー向上と自走支援',
+            'Office Hour、ハンズオン、ガイドラインを通じたエンジニア・非エンジニアの生成AI活用支援。社外では技術イベントでの登壇・運営、他社合同のAI活用勉強会の企画・モデレーション',
+            '第1回 freee AI AWARDS 特別賞',
           ],
         },
         'ai-driven-dev': {
@@ -68,8 +72,10 @@ export const ja: Dictionary = {
             '600名以上のエンジニアと約400名規模のPdM・ApDがAI開発ツールを実務で活用できるよう、基盤と支援体制を整備。',
           highlights: [
             'ツール評価と全社展開 — サンドボックスでの試験導入からエンタープライズ運用まで',
-            'Python LLM Proxy、社内ナレッジのVector Embeddings、GoによるLocal・Remote MCPを活用した社内AI開発基盤の整備',
-            'アクセス権限と利用ガイドラインを整備し、1on1・ハンズオン・導入後のフォローまで支援',
+            '社内初のMCPサーバーの開発・運用、Python製LLMゲートウェイの立ち上げ、社内ナレッジを検索するRAG基盤（Vector Embeddings）の構築',
+            'GoによるローカルMCP・リモートMCPの開発と、リモートMCPのパイロット運用・文書化・展開判断',
+            'AIツールの利用可否の線引きとガイドライン、エージェントのツール実行承認の仕組み、AIコードレビューの運用設計',
+            '1on1・ハンズオン・導入後のフォローによる定着支援',
           ],
         },
         'accounting-db': {
@@ -86,12 +92,14 @@ export const ja: Dictionary = {
           title: '債権・請求書',
           position: 'Software Engineer, Tech Lead',
           summary:
-            '請求書プロダクトの開発、その後のプロジェクトオーナーおよびTLとしての業務。',
+            '請求書の作成・送付サービスの機能開発と運用。機能開発と運用を分けず、リリース後の監視・障害対応まで一連で担当し、一部プロジェクトではオーナー・TLを担当。',
           highlights: [
-            '要件定義、設計、QA、運用準備までを一気通貫で担う機能開発',
-            '大量データとDBパフォーマンスへの対応: クエリ・インデックス・Replica DBの最適化、OOM・DB負荷・オンラインスキーマ変更への対応',
-            'インフラ移行、CI/CD、Datadogによるオブザーバビリティ',
-            'リリースしたものをチーム自身で運用できるようにするオンボーディングとRunbookの整備',
+            '要件定義からQA・運用準備まで一気通貫の機能開発: メール送付履歴、Public APIの拡張、プラン別の機能制御、カスタムインポート、一括取消の非同期化など',
+            'メール送付機能の不正利用対策（レート制限、ログ・アラート、認証・認可、監視）、Datadog・Bugsnagによる監視、OpenSearchの導入',
+            '大量データとDBパフォーマンスへの対応: クエリ・インデックス・Replica DBの最適化、ID列のbigint移行、OOM・DB負荷・オンラインスキーマ変更への対応',
+            'Pub/Subのイベント配信遅延と順序保証の改善、Cloud Functions第2世代への移行を含むインフラ移行、CI/CDの改善',
+            'デプロイ手順書、レビュー運用、監査向けエビデンス、オンボーディングとRunbookの整備',
+            '共通基盤チーム、デザイナー、会計・販売チームとの責任範囲や仕様の調整',
           ],
         },
       },
@@ -105,7 +113,7 @@ export const ja: Dictionary = {
           title: 'Generative AIプロダクト開発室 · プロダクト開発ユニット',
           position: 'Application Engineer',
           summary:
-            'LLMと生成AIを活用し、不動産B2B業務を効率化するPoC・MVPを企画・開発しました。',
+            '兼務として、LLMと生成AIを活用し不動産B2B業務を効率化する新規プロダクトのPoC・MVPを企画・開発しました。',
           highlights: [
             '技術検証から実プロダクトでの価値検証までをリード',
             'ユーザーフィードバックをもとに機能とプロダクトを改善',
@@ -115,10 +123,13 @@ export const ja: Dictionary = {
           title: 'プロダクトエンジニアリング3部 · 開発1グループ',
           position: 'Application Engineer',
           summary:
-            '不動産物件のアーカイブデータを管理し、検索・閲覧できるWebアプリケーションを開発・運用しました。',
+            '「LIFULL HOME\'S」の不動産アーカイブ領域で、物件のアーカイブデータを検索・閲覧できるWebアプリケーションを開発・運用しました。',
           highlights: [
-            'データベース設計を含むシステム全体を担当',
-            'クラウドインフラの構築と運用',
+            '約265万棟の物件詳細ページの機能開発: 画像一覧、周辺物件の口コミ、募集中物件の優先表示、他社口コミのアライアンス掲載（取込バッチとDB設計を含む）',
+            'Redis 2.xから6.2へのEOL対応（ElastiCache 4クラスタの無停止更新）、画像サーバーの脆弱性への無停止対応',
+            'Unit Testの拡充（カバレッジ3%→30%）と社内ツールへのCI導入',
+            '新システム移行の技術検証と不動産アーカイブ刷新（Ruby on Rails、Kubernetes、OpenTelemetry、Prometheus）',
+            '技術ブログ執筆、社内YouTubeチャンネルの立ち上げ・運営、PR自動化などの開発効率化',
           ],
         },
       },
@@ -151,12 +162,12 @@ export const ja: Dictionary = {
   projects: {
     'agent-guard':
       'AIコーディングエージェント、Gitフック、CIに対応したシークレット漏洩のリアルタイムガードレール。',
-    kollegium:
-      'チームチャット上で動くAIメンバーのためのオープンソースランタイムフレームワーク。',
+    'freee-mcp':
+      'freee会計・人事労務・請求書などのfreee APIをAIエージェントから操作できる、freee公式のMCPサーバーとAgent Skills（メンテナー）。',
+    werft:
+      'AIエージェントを自社インフラで定義・実行するためのプラットフォーム。Claude Agent SDKのセッションを隔離されたworkerで動かし、HTTP API・承認・チェックポイント復旧で制御する（source-available）。',
     'terraform-provider-claude-enterprise':
       'Claude Enterpriseのメンバー単位の利用上限を管理するコミュニティ製Terraform Provider。',
-    relay: 'Claude Code向けの個人用マルチエージェントオーケストレーター。',
-    mux: 'インタラクティブなTUIを備えたtmuxセッションマネージャー。',
   },
   education: {
     yeungjin: {
@@ -170,6 +181,13 @@ export const ja: Dictionary = {
       note: '卒業',
     },
   },
+  community: {
+    jtcl: {
+      name: 'Japan Tech Career Lab（JTCL）',
+      role: '副運営者',
+      description: '日本のIT企業で働く韓国人のコミュニティ（メンバー1,100人以上）。Slackコミュニティとオフラインミートアップを運営',
+    },
+  },
   skills: [
     {
       group: 'AIプラットフォーム',
@@ -180,7 +198,8 @@ export const ja: Dictionary = {
         'Vector DB',
         'OpenSearch',
         'エージェントのガバナンス',
-        'Langfuse',
+        'LiteLLM',
+        'Claude Agent SDK',
         'n8n',
         'Claude Enterpriseの運用',
       ],
@@ -191,7 +210,7 @@ export const ja: Dictionary = {
     },
     {
       group: 'インフラ',
-      items: ['AWS', 'Kubernetes', 'Terraform', 'Datadog', 'GitHub Actions', 'CI/CD'],
+      items: ['AWS', 'Google Cloud', 'Kubernetes', 'Terraform', 'Datadog', 'OpenTelemetry', 'GitHub Actions', 'CI/CD'],
     },
     {
       group: '語学',

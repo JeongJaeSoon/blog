@@ -40,7 +40,10 @@ export type Project = {
   id: string
   href: string
   stack: string[]
-  /** GitHub stars, refreshed by hand. Omit rather than guess. */
+  /**
+   * Fallback star count, shown only when the live count from GitHub cannot be
+   * fetched (see `lib/github.ts`). Omit rather than guess.
+   */
   stars?: number
 }
 
@@ -100,7 +103,7 @@ export const education: Education[] = [
   { id: 'yeungjin', start: '2013-03', end: '2022-02' },
 ]
 
-/** Public repositories worth showing. Star counts are refreshed by hand. */
+/** Public repositories worth showing. Star counts are fetched live from GitHub. */
 export const projects: Project[] = [
   {
     id: 'agent-guard',
@@ -109,24 +112,19 @@ export const projects: Project[] = [
     stars: 24,
   },
   {
-    id: 'kollegium',
-    href: 'https://github.com/JeongJaeSoon/kollegium',
-    stack: ['TypeScript', 'Slack'],
+    id: 'freee-mcp',
+    href: 'https://github.com/freee/freee-mcp',
+    stack: ['TypeScript', 'MCP', 'OAuth 2.0', 'Bun'],
+  },
+  {
+    id: 'werft',
+    href: 'https://github.com/JeongJaeSoon/werft',
+    stack: ['TypeScript', 'Bun', 'Claude Agent SDK', 'PostgreSQL', 'Kubernetes'],
   },
   {
     id: 'terraform-provider-claude-enterprise',
     href: 'https://github.com/JeongJaeSoon/terraform-provider-claude-enterprise',
     stack: ['Go', 'Terraform'],
-  },
-  {
-    id: 'relay',
-    href: 'https://github.com/JeongJaeSoon/relay',
-    stack: ['TypeScript'],
-  },
-  {
-    id: 'mux',
-    href: 'https://github.com/JeongJaeSoon/mux',
-    stack: ['Go'],
   },
 ]
 
@@ -154,7 +152,8 @@ export type Talk = {
   id: string
   /** Title in the language it was delivered in. */
   originalTitle: string
-  href: string
+  /** Slide deck. Omit when no public deck exists; the title then shows unlinked. */
+  href?: string
   /** Event it was given at — shown verbatim, not translated. */
   event: string
   /** `YYYY-MM-DD` or `YYYY-MM`, same precision rule as publications. */
@@ -196,6 +195,14 @@ export const talks: Talk[] = [
     event: 'Qiita Bash',
     // The date is in the event itself, not inferred.
     date: '2025-11-14',
+    lang: 'ja',
+  },
+  {
+    id: 'stech-fes-2025',
+    // No public deck, so this entry is listed by name only.
+    originalTitle: 'STECH FES 2025',
+    event: 'STECH FES 2025',
+    date: '2025-11-15',
     lang: 'ja',
   },
 ]
@@ -276,6 +283,15 @@ export const publications: Publication[] = [
  * a *share* embed. Create one at wakatime.com → Settings → Embeddable Charts,
  * then drop the `.svg` URLs here. Leave the array empty to hide the section.
  */
+export type Community = {
+  /** Key into `dictionary.community`, where the name and role are translated. */
+  id: string
+  href?: string
+}
+
+/** Communities you help run. Member counts must match a public source. */
+export const community: Community[] = [{ id: 'jtcl' }]
+
 export const codingStats: { title: string; svg: string }[] = [
   // { title: 'Languages · last 30 days', svg: 'https://wakatime.com/share/@you/xxxx.svg' },
 ]
