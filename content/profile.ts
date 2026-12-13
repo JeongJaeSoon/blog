@@ -40,7 +40,10 @@ export type Project = {
   id: string
   href: string
   stack: string[]
-  /** GitHub stars, refreshed by hand. Omit rather than guess. */
+  /**
+   * Fallback star count, shown only when the live count from GitHub cannot be
+   * fetched (see `lib/github.ts`). Omit rather than guess.
+   */
   stars?: number
 }
 
@@ -100,7 +103,7 @@ export const education: Education[] = [
   { id: 'yeungjin', start: '2013-03', end: '2022-02' },
 ]
 
-/** Public repositories worth showing. Star counts are refreshed by hand. */
+/** Public repositories worth showing. Star counts are fetched live from GitHub. */
 export const projects: Project[] = [
   {
     id: 'agent-guard',

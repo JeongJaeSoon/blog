@@ -15,6 +15,7 @@ import { getDictionary, type Dictionary } from '@/content/i18n'
 import { isLocale, type Locale } from '@/lib/i18n'
 import { getAllPosts, type PostMeta } from '@/lib/posts'
 import { formatDate, month, period, publicationDate } from '@/lib/format'
+import { getStars } from '@/lib/github'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -203,7 +204,11 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
   )
 }
 
-function Projects({ t }: { t: Dictionary }) {
+async function Projects({ t }: { t: Dictionary }) {
+  const stars = await Promise.all(
+    projects.map((project) => getStars(project.href, project.stars)),
+  )
+
   return (
     <Section
       title={t.sections.openSource}
@@ -219,7 +224,7 @@ function Projects({ t }: { t: Dictionary }) {
       }
     >
       <ul className="space-y-4">
-        {projects.map((project) => (
+        {projects.map((project, i) => (
           <li key={project.id} className="print-avoid-break">
             <div className="flex flex-wrap items-baseline gap-x-2.5">
               <a
@@ -230,8 +235,8 @@ function Projects({ t }: { t: Dictionary }) {
               >
                 {project.id}
               </a>
-              {project.stars !== undefined && (
-                <span className="font-mono text-xs text-faint">★ {project.stars}</span>
+              {stars[i] !== undefined && (
+                <span className="font-mono text-xs text-faint">★ {stars[i]}</span>
               )}
             </div>
             <p className="mt-1 text-sm text-muted">{t.projects[project.id]}</p>
