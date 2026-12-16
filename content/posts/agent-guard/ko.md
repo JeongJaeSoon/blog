@@ -18,7 +18,7 @@ r/ClaudeCode의 글들도 같은 이야기다. 어떤 개발자는 에이전트�
 
 기존 도구는 이걸 못 막았다. 시크릿 스캐너는 Git을 본다. 키가 이미 트랜스크립트에 들어간 뒤인 커밋 시점에 잡는다. deny 룰은 Read 도구는 막지만 bash의 `cat .env`는 못 막는다. 내 프로그램이 크래시 나면서 찍어내는 설정값도 못 막는다. `CLAUDE.md`에 적는 지시는 모델에 대한 부탁이지 강제가 아니다. 파일이 필요하다고 판단한 모델은 내 지시와 다투고, 가끔은 이긴다.
 
-그래서 내가 원하던 통제를 직접 만들었다. 모델 바깥에서 도는 검사다. 도구가 실행되기 전에 돌고, 출력이 돌아온 뒤에 돌고, 무언가가 Git에 들어가기 전에 돈다. 그게 [Agent Guard](https://github.com/JeongJaeSoon/agent-guard)다.
+그래서 내가 원하던 통제를 직접 만들었다. 모델 바깥에서 도는 검사다. 도구가 실행되기 전에 돌고, 출력이 돌아온 뒤에 돌고, 무언가가 Git에 들어가기 전에 돈다. 그게 [Agent Guard](https://github.com/94soon/agent-guard)다.
 
 ## 무엇을 하나
 
@@ -28,7 +28,7 @@ Agent Guard는 Claude Code와 Codex를 위한 로컬 우선 가드레일이다. 
 - 출력이 돌아온 뒤에는 지원되는 도구 출력에 포함된 시크릿 형태의 값을 모델이 보기 전에 마스킹한다. 키가 파일에서 왔든 명령에서 왔든 내 프로그램의 에러 출력에서 왔든, 마스킹은 구분하지 않는다.
 - Git 안에서는 네이티브 pre-commit 훅이 누가 하든 모든 로컬 커밋을 스캔한다. GitHub Action은 푸시와 PR을 다시 스캔해서 뒤를 받친다.
 
-![Agent Guard 동작 모습: 개인 키가 든 .env 읽기는 차단되고, 셸 출력에서는 키가 [REDACTED]로 표시된다](https://raw.githubusercontent.com/JeongJaeSoon/agent-guard/main/docs/demo.gif)
+![Agent Guard 동작 모습: 개인 키가 든 .env 읽기는 차단되고, 셸 출력에서는 키가 [REDACTED]로 표시된다](https://raw.githubusercontent.com/94soon/agent-guard/main/docs/demo.gif)
 
 ## 이 프로젝트가 추구하는 것
 
@@ -56,7 +56,7 @@ Agent Guard는 Claude Code와 Codex를 위한 로컬 우선 가드레일이다. 
 
 ## 빠른 시작
 
-플러그인을 설치하고([설치 가이드](https://github.com/JeongJaeSoon/agent-guard/blob/main/docs/installation.md)) 가이드 셋업을 실행한다.
+플러그인을 설치하고([설치 가이드](https://github.com/94soon/agent-guard/blob/main/docs/installation.md)) 가이드 셋업을 실행한다.
 
 ```text
 # Claude Code
@@ -94,4 +94,4 @@ Agent Guard는 심층 방어이지 볼트(금고)가 아니고 DLP 시스템도 
 
 모델이 본 적 없는 키는 모델이 흘릴 수도, 쓸 수도, 커밋할 수도 없다.
 
-MIT 라이선스 오픈소스다: [github.com/JeongJaeSoon/agent-guard](https://github.com/JeongJaeSoon/agent-guard). 네 트랜스크립트에서 시크릿 하나라도 지켜줬다면, 스타가 다른 개발자들이 이걸 찾는 데 도움이 된다.
+MIT 라이선스 오픈소스다: [github.com/94soon/agent-guard](https://github.com/94soon/agent-guard). 네 트랜스크립트에서 시크릿 하나라도 지켜줬다면, 스타가 다른 개발자들이 이걸 찾는 데 도움이 된다.
