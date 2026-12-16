@@ -18,7 +18,7 @@ Threads on r/ClaudeCode tell the same story. One developer found the agent had t
 
 The tools I already had did not cover this. Secret scanners watch Git, so they catch a key at commit time, after the key has already been in the transcript. Deny rules cover the Read tool. They do not cover `cat .env` in bash, and they do not cover the config your own program prints when it crashes. Instructions in `CLAUDE.md` are requests to the model, not enforcement. A model that decides a task needs the file will argue with your instructions, and sometimes it wins.
 
-So I built the control I wanted: a check that runs outside the model. It runs before a tool executes, after output comes back, and before anything enters Git. That is [Agent Guard](https://github.com/JeongJaeSoon/agent-guard).
+So I built the control I wanted: a check that runs outside the model. It runs before a tool executes, after output comes back, and before anything enters Git. That is [Agent Guard](https://github.com/94soon/agent-guard).
 
 ## What it does
 
@@ -28,7 +28,7 @@ Agent Guard is a local-first guardrail for Claude Code and Codex. It also ships 
 - After output comes back, it masks secret-like values in supported tool output before the model sees them. The key can come from a file, a command, or your program's error output. The masking does not care which.
 - In Git itself, the native pre-commit hook scans every local commit, whoever makes it. The GitHub Action scans pushes and pull requests again as a backstop.
 
-![Agent Guard in action: reads of a .env holding a private key are blocked, and shell output shows the key as [REDACTED]](https://raw.githubusercontent.com/JeongJaeSoon/agent-guard/main/docs/demo.gif)
+![Agent Guard in action: reads of a .env holding a private key are blocked, and shell output shows the key as [REDACTED]](https://raw.githubusercontent.com/94soon/agent-guard/main/docs/demo.gif)
 
 ## What the project is aiming for
 
@@ -56,7 +56,7 @@ The idea is simple. The surface it has to cover is not. Most of the work went in
 
 ## Quick start
 
-Install the plugin (see the [installation guide](https://github.com/JeongJaeSoon/agent-guard/blob/main/docs/installation.md)), then run the guided setup:
+Install the plugin (see the [installation guide](https://github.com/94soon/agent-guard/blob/main/docs/installation.md)), then run the guided setup:
 
 ```text
 # Claude Code
@@ -94,4 +94,4 @@ Agent Guard is defense in depth. It is not a vault and not a DLP system. It does
 
 A key the model never sees is a key it cannot leak, spend, or commit.
 
-Agent Guard is MIT-licensed and open source: [github.com/JeongJaeSoon/agent-guard](https://github.com/JeongJaeSoon/agent-guard). If it keeps a secret out of a transcript for you, a star helps other developers find it.
+Agent Guard is MIT-licensed and open source: [github.com/94soon/agent-guard](https://github.com/94soon/agent-guard). If it keeps a secret out of a transcript for you, a star helps other developers find it.

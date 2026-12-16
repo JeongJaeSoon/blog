@@ -107,7 +107,7 @@ export const education: Education[] = [
 export const projects: Project[] = [
   {
     id: 'agent-guard',
-    href: 'https://github.com/JeongJaeSoon/agent-guard',
+    href: 'https://github.com/94soon/agent-guard',
     stack: ['Shell', 'gitleaks', 'GitHub Actions'],
     stars: 24,
   },

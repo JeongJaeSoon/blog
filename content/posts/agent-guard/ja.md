@@ -18,7 +18,7 @@ r/ClaudeCodeの投稿も同じ話をしています。ある開発者は、エ�
 
 手元にあったツールでは防げませんでした。シークレットスキャナはGitを見ます。キーがすでにトランスクリプトに入った後の、コミット時点で捕まえます。denyルールはReadツールを止めますが、bashの`cat .env`は止められません。自分のプログラムがクラッシュ時に吐く設定値も止められません。`CLAUDE.md`の指示はモデルへのお願いであり、強制ではありません。ファイルが必要だと判断したモデルは指示に反論し、ときには勝ちます。
 
-そこで欲しかった制御を自分で作りました。モデルの外側で動く検査です。ツールが実行される前に動き、出力が戻った後にも動き、何かがGitへ入る前にも動きます。それが[Agent Guard](https://github.com/JeongJaeSoon/agent-guard)です。
+そこで欲しかった制御を自分で作りました。モデルの外側で動く検査です。ツールが実行される前に動き、出力が戻った後にも動き、何かがGitへ入る前にも動きます。それが[Agent Guard](https://github.com/94soon/agent-guard)です。
 
 ## 何をするものか
 
@@ -28,7 +28,7 @@ Agent GuardはClaude CodeとCodexのためのローカル優先のガードレ�
 - 出力が戻った後に、対応するツール出力に含まれるシークレットらしい値を、モデルが見る前にマスクします。キーがファイルから来たのか、コマンドから来たのか、プログラムのエラー出力から来たのかは問いません。
 - Gitの中では、ネイティブなpre-commitフックが、誰のものであれすべてのローカルコミットをスキャンします。GitHub Actionがプッシュとプルリクエストをもう一度スキャンし、後ろを支えます。
 
-![Agent Guardの動作: 秘密鍵の入った.envの読み取りは止められ、シェル出力ではキーが[REDACTED]と表示されます](https://raw.githubusercontent.com/JeongJaeSoon/agent-guard/main/docs/demo.gif)
+![Agent Guardの動作: 秘密鍵の入った.envの読み取りは止められ、シェル出力ではキーが[REDACTED]と表示されます](https://raw.githubusercontent.com/94soon/agent-guard/main/docs/demo.gif)
 
 ## このプロジェクトが目指すもの
 
@@ -56,7 +56,7 @@ Agent GuardはClaude CodeとCodexのためのローカル優先のガードレ�
 
 ## クイックスタート
 
-プラグインをインストールし([インストールガイド](https://github.com/JeongJaeSoon/agent-guard/blob/main/docs/installation.md))、ガイド付きセットアップを実行します。
+プラグインをインストールし([インストールガイド](https://github.com/94soon/agent-guard/blob/main/docs/installation.md))、ガイド付きセットアップを実行します。
 
 ```text
 # Claude Code
@@ -94,4 +94,4 @@ Agent Guardは多層防御であり、ボールト(保管庫)でもDLPシステ�
 
 モデルが見たことのないキーは、モデルが漏らすことも、使うことも、コミットすることもできません。
 
-MITライセンスのオープンソースです: [github.com/JeongJaeSoon/agent-guard](https://github.com/JeongJaeSoon/agent-guard)。あなたのトランスクリプトからシークレットを1つでも守れたなら、スターが他の開発者の目に留まる助けになります。
+MITライセンスのオープンソースです: [github.com/94soon/agent-guard](https://github.com/94soon/agent-guard)。あなたのトランスクリプトからシークレットを1つでも守れたなら、スターが他の開発者の目に留まる助けになります。
