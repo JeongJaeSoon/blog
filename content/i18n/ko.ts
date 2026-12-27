@@ -35,7 +35,7 @@ export const ko: Dictionary = {
     present: '현재',
   },
   profile: {
-    headline: '시니어 AI 플랫폼 엔지니어',
+    headline: 'Senior AI Platform Engineer',
     org: 'CAIO Office, freee K.K.',
     locationLine: '일본 도쿄 — 대구 출신',
     about: [
@@ -48,12 +48,12 @@ export const ko: Dictionary = {
   experience: {
     freee: {
       company: 'freee 주식회사',
-      position: '시니어 AI 플랫폼 엔지니어, 테크 리드 — CAIO Office',
+      position: 'Senior AI Platform Engineer, Tech Lead — CAIO Office',
       location: '일본 도쿄',
       roles: {
         'ai-platform': {
           title: 'AI 플랫폼 엔지니어링',
-          position: '시니어 AI 플랫폼 엔지니어, 테크 리드',
+          position: 'Senior AI Platform Engineer, Tech Lead',
           summary:
             '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·Governance·교육을 맡고 있습니다.',
           groups: [
