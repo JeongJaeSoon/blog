@@ -141,7 +141,7 @@ export const ko: Dictionary = {
       company: 'Xenia',
       position: 'AI Transformation Engineer (프리랜서)',
       location: '',
-      summary: '경영지원 부문의 AI·시스템 도입을 지원합니다.',
+      summary: '경영지원 부문의 업무 과제를 발굴해 구체화하고, 업무 흐름을 정형화한 뒤 AI와 시스템을 직접 도입하고 개선해 업무를 효율화합니다.',
     },
     lifull: {
       company: 'LIFULL 주식회사',

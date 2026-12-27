@@ -141,7 +141,7 @@ export const en: Dictionary = {
       company: 'Xenia',
       position: 'AI Transformation Engineer (Freelance)',
       location: '',
-      summary: 'I support the adoption of AI and systems in corporate functions.',
+      summary: 'I identify and define business problems in corporate functions, standardize workflows, and implement and improve AI and system solutions that make the work more efficient.',
     },
     lifull: {
       company: 'LIFULL Co., Ltd.',
