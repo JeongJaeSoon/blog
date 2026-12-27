@@ -42,6 +42,7 @@ export const ko: Dictionary = {
       '2,300명이 넘는 규모의 기업 freee에서 전사 AI 플랫폼을 만드는 테크 리드입니다. 엔지니어부터 영업, 고객 지원, 인사까지 여러 직종이 AI 에이전트에 안심하고 일을 맡길 수 있도록 플랫폼과 인프라, 거버넌스, 보안을 맡고, 각 팀이 스스로 업무를 개선하도록 돕는 인에이블링도 함께합니다.',
       '전사 LLM 게이트웨이와 원격 MCP 게이트웨이를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 메인테이너로서 관리하며, Claude를 비롯한 생성 AI 도구의 전사 도입과 거버넌스를 맡고 있습니다. 사내 AI 워크플로우 자동화 기반(n8n)과 RAG/MCP용 컨텍스트 파이프라인도 정비하고, 각 부문의 업무에 맞춘 AI 워크플로우·Agent 설계부터 핸즈온·문서화를 통한 사내 확산까지 리드합니다.',
       '그전에는 freee에서 채권·청구서 프로덕트를 엔드투엔드로 개발했고, 그보다 앞서 LIFULL에서는 부동산 데이터 검색·열람 웹 애플리케이션을 개발·운영하며 Generative AI·LLM을 활용한 B2B 업무 효율화 PoC와 MVP까지 기획·개발했습니다. 제품을 실제로 운영하고 AI 기술을 비즈니스 가치로 검증해 온 경험이 플랫폼 업무의 기반입니다. 운영할 수 없는 기능은 완성된 것이 아닙니다.',
+      '앞으로는 AI 에이전트가 사람과 나란히 일할 수 있도록, 에이전트 실행 기반과 정책·가드레일, 관측성을 만드는 데 집중하려고 합니다.',
     ],
   },
   experience: {
@@ -59,7 +60,7 @@ export const ko: Dictionary = {
             {
               label: '플랫폼',
               items: [
-                '전사 LLM 게이트웨이(Claude·OpenAI·Amazon Bedrock) 개발·운영: Claude Code·Codex 패스스루, 사용자별 레이트 리밋과 월간 사용 한도, 사용량·비용 가시화, OpenTelemetry 트레이싱',
+                '전사 LLM 게이트웨이(Claude·OpenAI·Amazon Bedrock) 개발·운영: Claude Code·Codex 패스스루, 사용자별 레이트 리밋과 월간 사용 한도, 사용량·비용 가시화',
                 '원격 MCP 게이트웨이 설계·개발·운영과 외부 서비스 MCP 연동 확대',
                 'freee 공식 OSS「freee-mcp」메인테이너: 개인 개발 도구를 회사 OSS로 전환하기 위한 법무·지식재산 조율, Streamable HTTP 기반 원격 MCP화, 스테이트리스화를 통한 멀티 Pod 대응, OAuth 보안 강화와 관측성 개선',
                 '사내 AI 워크플로우 자동화 기반(n8n) 구축·운영, Vector DB를 활용한 RAG/MCP용 컨텍스트 데이터 파이프라인 정비',
@@ -69,21 +70,23 @@ export const ko: Dictionary = {
               label: '인프라와 신뢰성',
               items: [
                 'AWS·Kubernetes·Terraform 기반 인프라 운영',
-                'Product SRE 활동을 이어가며 AI 공통 기반의 안정 운영 담당: Datadog 모니터링, SLO 운영, 장애 예방',
+                'OpenTelemetry·Datadog 기반 관측성(Observability) 정비',
+                'Product SRE 활동을 이어가며 AI 공통 기반의 안정 운영 담당: SLO 운영과 장애 예방',
               ],
             },
             {
               label: '거버넌스',
               items: [
-                'Claude 샌드박스 검증부터 Enterprise 플랜까지 전사 도입: ID 관리와 연동한 계정 동기화, 권한 관리, 예산·사용량 공개와 관리',
-                'Claude Code·Codex·Devin 등 AI 도구의 사용 승인 기준·가이드라인과 기술적 가드레일 정비',
+                '이용 기준: 생성 AI·LLM 이용 정책과 가이드라인, 도구별 사용 승인 기준, 기술적 가드레일',
+                '데이터 연계: 사내 데이터를 AI와 MCP에 연결할 때의 접근 권한, 개인정보 필터, 감사 로그',
+                'AI 도구 관리: Claude Enterprise 등 AI 도구의 전사 도입과 계정·권한·예산, 사용량 관리',
               ],
             },
             {
               label: '보안',
               items: [
-                '원격 MCP 게이트웨이의 인증·인가(OAuth 2.1, 외부 서비스 위임 인가), 개인정보 필터와 감사 로그',
-                'DevSecOps 추진: 소프트웨어 배포 공급망 보안, 취약점 분류와 대응, 팀 내 보안 창구 담당',
+                '원격 MCP 게이트웨이의 인증·인가: OAuth 2.1과 외부 서비스 위임 인가',
+                'DevSecOps 추진: 소프트웨어 공급망 보안, 취약점 분류와 대응, 팀 내 보안 창구 담당',
               ],
             },
             {
