@@ -14,7 +14,14 @@ export type RoleText = {
   /** Role-specific job title, distinct from the department or team name. */
   position?: string
   summary: string
+  /** Highlights under short labels, rendered above `highlights`. */
+  groups?: HighlightGroup[]
   highlights: string[]
+}
+
+export type HighlightGroup = {
+  label: string
+  items: string[]
 }
 
 export type JobText = {
