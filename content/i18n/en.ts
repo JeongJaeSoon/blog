@@ -39,10 +39,10 @@ export const en: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: 'Tokyo, Japan — from Daegu, Korea',
     about: [
-      'I am a tech lead building the company-wide AI platform at freee, a company of more than 2,300 employees. I work on the platform, infrastructure, governance, and security that let people in many roles, from engineering to sales, customer support, and HR, hand work to AI agents with confidence. I also work on enablement, helping each team improve its own work with AI.',
-      'I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow automation platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
+      'I am a tech lead building the company-wide AI platform at freee, a company of more than 2,300 employees. I work on the platform, infrastructure, governance, and security that let anyone, from engineering to sales, customer support, and HR, hand work to AI agents with confidence. I also work on enablement, helping each team improve its work.',
+      'I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools. I also run the internal AI workflow automation platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
       'Before that, I delivered the receivables and invoicing product at freee end to end. Earlier at LIFULL, I built and operated a web application for searching and viewing archived real-estate listing data, then led PoCs and MVPs applying generative AI and LLMs to improve B2B real-estate operations. That experience of operating real products and validating AI against business value is the foundation I bring to platform work. A feature is not done until it is operable.',
-      'Next, I am focusing on the agent runtime, policies and guardrails, and observability that let AI agents work side by side with people.',
+      'Next, I am focusing on the agent runtime, policies and guardrails, and observability, so that AI agents can work side by side with people.',
     ],
   },
   experience: {
@@ -79,7 +79,7 @@ export const en: Dictionary = {
               items: [
                 'Usage standards: policies and guidelines for generative AI and LLMs, approval criteria for each tool, and technical guardrails',
                 'Data access: permissions, PII filtering, and audit logs when company data is connected to AI and MCP',
-                'AI tool management: company-wide rollout of tools such as Claude Enterprise, with accounts, permissions, budgets, and usage',
+                'AI tool management: company-wide rollout of tools such as Claude Enterprise, with account, permission, and usage management',
               ],
             },
             {
@@ -93,7 +93,7 @@ export const en: Dictionary = {
               label: 'Enablement',
               items: [
                 'Department discovery, AI workflow and agent design, and leadership from showcase through validation and company-wide rollout',
-                'Office hours, hands-on sessions, and guidelines for engineers and non-engineers; outside the company, talks and event organising, and a cross-company AI study group',
+                'Office Hours, hands-on sessions, and guidelines for engineers and non-engineers; outside the company, talks and event organising, and a cross-company AI study group',
               ],
             },
           ],
@@ -144,7 +144,7 @@ export const en: Dictionary = {
       company: 'Xenia',
       position: 'AI Transformation Engineer (Freelance)',
       location: '',
-      summary: 'I identify and define business problems in corporate functions, standardize workflows, and implement and improve AI and system solutions that make the work more efficient.',
+      summary: 'I identify business problems in corporate functions, standardize workflows, and then implement and improve AI and system solutions that make the work more efficient.',
     },
     lifull: {
       company: 'LIFULL Co., Ltd.',
