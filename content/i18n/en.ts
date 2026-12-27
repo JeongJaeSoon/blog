@@ -40,7 +40,7 @@ export const en: Dictionary = {
     locationLine: 'Tokyo, Japan — from Daegu, Korea',
     about: [
       'I am a tech lead building the company-wide AI platform at freee, a company of more than 2,300 employees. I work on the platform, infrastructure, governance, and security that let people in many roles, from engineering to sales, customer support, and HR, hand work to AI agents with confidence. I also work on enablement, helping each team improve its own work with AI.',
-      'I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
+      'I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow automation platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
       'Before that, I delivered the receivables and invoicing product at freee end to end. Earlier at LIFULL, I built and operated a web application for searching and viewing archived real-estate listing data, then led PoCs and MVPs applying generative AI and LLMs to improve B2B real-estate operations. That experience of operating real products and validating AI against business value is the foundation I bring to platform work. A feature is not done until it is operable.',
     ],
   },
@@ -62,7 +62,7 @@ export const en: Dictionary = {
                 'Company-wide LLM gateway (Claude, OpenAI, Amazon Bedrock): Claude Code and Codex pass-through, per-user rate limits and monthly caps, usage and cost dashboards, and OpenTelemetry tracing',
                 'Remote MCP gateway, with wider MCP integration with external services',
                 'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
-                'Built and operate the internal AI workflow platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
+                'Built and operate the internal AI workflow automation platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
               ],
             },
             {
