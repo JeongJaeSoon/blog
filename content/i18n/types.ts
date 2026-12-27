@@ -14,7 +14,14 @@ export type RoleText = {
   /** Role-specific job title, distinct from the department or team name. */
   position?: string
   summary: string
+  /** Highlights under short labels, rendered above `highlights`. */
+  groups?: HighlightGroup[]
   highlights: string[]
+}
+
+export type HighlightGroup = {
+  label: string
+  items: string[]
 }
 
 export type JobText = {
@@ -25,8 +32,13 @@ export type JobText = {
   company: string
   /** Résumé job title. Empty string hides the line. */
   position: string
-  /** Where the job was, translated — e.g. "Tokyo, Japan" / "도쿄, 일본". */
+  /**
+   * Where the job was, translated — e.g. "Tokyo, Japan" / "도쿄, 일본".
+   * Empty string hides the line.
+   */
   location: string
+  /** One-line description, for a job that is not broken down into roles. */
+  summary?: string
   roles?: Record<string, RoleText>
 }
 

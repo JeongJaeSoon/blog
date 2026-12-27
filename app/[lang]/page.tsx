@@ -162,9 +162,14 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
               {text?.position && (
                 <p className="mt-0.5 text-sm text-muted">{text.position}</p>
               )}
-              <p className="mt-0.5 font-mono text-xs text-faint">
-                {text?.location}
-              </p>
+              {text?.location && (
+                <p className="mt-0.5 font-mono text-xs text-faint">
+                  {text.location}
+                </p>
+              )}
+              {text?.summary && (
+                <p className="mt-2 text-sm text-muted">{text.summary}</p>
+              )}
 
               {job.roles && (
                 <div className="mt-4 space-y-5 border-l border-line pl-5">
@@ -183,16 +188,15 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
                           <p className="mt-0.5 text-sm text-muted">{roleText.position}</p>
                         )}
                         <p className="mt-1 text-sm text-muted">{roleText.summary}</p>
-                        <ul className="mt-2 space-y-1 text-sm text-muted">
-                          {roleText.highlights.map((highlight) => (
-                            <li key={highlight} className="flex gap-2.5">
-                              <span aria-hidden className="text-faint">
-                                ·
-                              </span>
-                              <span>{highlight}</span>
-                            </li>
-                          ))}
-                        </ul>
+                        {roleText.groups?.map((group) => (
+                          <div key={group.label} className="mt-3">
+                            <h5 className="text-sm font-medium">{group.label}</h5>
+                            <Highlights items={group.items} />
+                          </div>
+                        ))}
+                        <div className={roleText.groups && 'mt-4'}>
+                          <Highlights items={roleText.highlights} />
+                        </div>
                       </div>
                     )
                   })}
@@ -203,6 +207,21 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
         })}
       </div>
     </Section>
+  )
+}
+
+function Highlights({ items }: { items: string[] }) {
+  return (
+    <ul className="mt-2 space-y-1 text-sm text-muted">
+      {items.map((item) => (
+        <li key={item} className="flex gap-2.5">
+          <span aria-hidden className="text-faint">
+            ·
+          </span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
   )
 }
 
