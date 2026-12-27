@@ -62,16 +62,16 @@ export const en: Dictionary = {
               items: [
                 'Company-wide LLM gateway (Claude, OpenAI, Amazon Bedrock): Claude Code and Codex pass-through, per-user rate limits and monthly caps, and usage and cost dashboards',
                 'Remote MCP gateway, with wider MCP integration with external services',
-                'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
+                'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a tool built by an in-house developer into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
                 'Built and operate the internal AI workflow automation platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
               ],
             },
             {
-              label: 'Infrastructure and reliability',
+              label: 'Infrastructure & Reliability',
               items: [
                 'Infrastructure operations on AWS, Kubernetes, and Terraform',
                 'Observability with OpenTelemetry and Datadog',
-                'Continued Product SRE work for stable operation of the shared AI platform: SLOs and incident prevention',
+                'Product SRE work such as SLOs and incident prevention',
               ],
             },
             {
@@ -79,7 +79,7 @@ export const en: Dictionary = {
               items: [
                 'Usage standards: policies and guidelines for generative AI and LLMs, approval criteria for each tool, and technical guardrails',
                 'Data access: permissions, PII filtering, and audit logs when company data is connected to AI and MCP',
-                'AI tool management: company-wide rollout of tools such as Claude Enterprise, with account, permission, and usage management',
+                'AI tool management: company-wide rollout of tools such as Claude Enterprise, account and permission management through infrastructure as code (IaC), and usage management',
               ],
             },
             {

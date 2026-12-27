@@ -39,10 +39,10 @@ export const ko: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: '일본 도쿄 — 대구 출신',
     about: [
-      '2,300명이 넘는 규모의 기업 freee에서 전사 AI 플랫폼을 만드는 테크 리드입니다. 엔지니어부터 영업, 고객 지원, 인사까지 누구나 AI 에이전트에 안심하고 일을 맡길 수 있도록 플랫폼, 인프라, 거버넌스, 보안을 맡고, 각 팀의 업무 개선을 돕는 인에이블링도 하고 있습니다.',
-      '전사 LLM 게이트웨이와 원격 MCP 게이트웨이를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 메인테이너로서 관리하며, 생성 AI 도구의 전사 도입과 거버넌스를 맡고 있습니다. 사내 AI 워크플로우 자동화 기반(n8n)과 RAG/MCP용 컨텍스트 파이프라인도 정비하고, 각 부문의 업무에 맞춘 AI 워크플로우·Agent 설계부터 핸즈온·문서화를 통한 사내 확산까지 리드합니다.',
+      '2,300명이 넘는 규모의 기업 freee에서 전사 AI Platform을 만드는 Tech Lead입니다. 엔지니어부터 영업, 고객 지원, 인사까지 누구나 AI Agent에 안심하고 일을 맡길 수 있도록 Platform, Infrastructure, Governance, Security를 맡고, 각 팀의 업무 개선을 돕는 Enabling도 하고 있습니다.',
+      '전사 LLM Gateway와 Remote MCP Gateway를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 Maintainer로서 관리하며, 생성 AI 도구의 전사 도입과 Governance를 맡고 있습니다. 사내 AI Workflow Automation 기반(n8n)과 RAG/MCP용 Context Pipeline도 정비하고, 각 부문의 업무에 맞춘 AI Workflow·Agent 설계부터 Hands-on·문서화를 통한 사내 확산까지 리드합니다.',
       '그전에는 freee에서 채권·청구서 프로덕트를 엔드투엔드로 개발했고, 그보다 앞서 LIFULL에서는 부동산 데이터 검색·열람 웹 애플리케이션을 개발·운영하며 Generative AI·LLM을 활용한 B2B 업무 효율화 PoC와 MVP까지 기획·개발했습니다. 제품을 실제로 운영하고 AI 기술을 비즈니스 가치로 검증해 온 경험이 플랫폼 업무의 기반입니다. 운영할 수 없는 기능은 완성된 것이 아닙니다.',
-      '앞으로는 AI 에이전트가 사람과 나란히 일하는 환경을 목표로, 에이전트 실행 기반과 정책·가드레일, 관측성에 집중합니다.',
+      '앞으로는 AI Agent가 사람과 나란히 일하는 환경을 목표로, Agent Runtime과 Policy·Guardrail, Observability에 집중합니다.',
     ],
   },
   experience: {
@@ -55,45 +55,45 @@ export const ko: Dictionary = {
           title: 'AI 플랫폼 엔지니어링',
           position: '시니어 AI 플랫폼 엔지니어, 테크 리드',
           summary:
-            '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·거버넌스·교육을 맡고 있습니다.',
+            '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·Governance·교육을 맡고 있습니다.',
           groups: [
             {
-              label: '플랫폼',
+              label: 'Platform',
               items: [
-                '전사 LLM 게이트웨이(Claude·OpenAI·Amazon Bedrock) 개발·운영: Claude Code·Codex 패스스루, 사용자별 레이트 리밋과 월간 사용 한도, 사용량·비용 가시화',
-                '원격 MCP 게이트웨이 설계·개발·운영과 외부 서비스 MCP 연동 확대',
-                'freee 공식 OSS「freee-mcp」메인테이너: 개인 개발 도구를 회사 OSS로 전환하기 위한 법무·지식재산 조율, Streamable HTTP 기반 원격 MCP화, 스테이트리스화를 통한 멀티 Pod 대응, OAuth 보안 강화와 관측성 개선',
-                '사내 AI 워크플로우 자동화 기반(n8n) 구축·운영, Vector DB를 활용한 RAG/MCP용 컨텍스트 데이터 파이프라인 정비',
+                '전사 LLM Gateway(Claude·OpenAI·Amazon Bedrock) 개발·운영: Claude Code·Codex Pass-through, 사용자별 Rate Limit과 월간 사용 한도, 사용량·비용 가시화',
+                'Remote MCP Gateway 설계·개발·운영과 외부 서비스 MCP 연동 확대',
+                'freee 공식 OSS「freee-mcp」Maintainer: 사내 개발자가 만든 도구를 회사 OSS로 전환하기 위한 법무·지식재산 조율, Streamable HTTP 기반 Remote MCP화, Stateless화를 통한 Multi-Pod 대응, OAuth 보안 강화와 Observability 개선',
+                '사내 AI Workflow Automation 기반(n8n) 구축·운영, Vector DB를 활용한 RAG/MCP용 Context Data Pipeline 정비',
               ],
             },
             {
-              label: '인프라와 신뢰성',
+              label: 'Infrastructure & Reliability',
               items: [
                 'AWS·Kubernetes·Terraform 기반 인프라 운영',
-                'OpenTelemetry·Datadog 기반 관측성(Observability) 정비',
-                'Product SRE 활동을 이어가며 AI 공통 기반의 안정 운영 담당: SLO 운영과 장애 예방',
+                'OpenTelemetry·Datadog 기반 Observability 정비',
+                'SLO 운영과 장애 예방 등 Product SRE 활동',
               ],
             },
             {
-              label: '거버넌스',
+              label: 'Governance',
               items: [
-                '이용 기준: 생성 AI·LLM 이용 정책과 가이드라인, 도구별 사용 승인 기준, 기술적 가드레일',
-                '데이터 연계: 사내 데이터를 AI와 MCP에 연결할 때의 접근 권한, 개인정보 필터, 감사 로그',
-                'AI 도구 관리: Claude Enterprise 등 AI 도구의 전사 도입과 계정·권한, 사용량 관리',
+                '이용 기준: 생성 AI·LLM 이용 정책과 가이드라인, 도구별 사용 승인 기준, 기술적 Guardrail',
+                '데이터 연계: 사내 데이터를 AI와 MCP에 연결할 때의 접근 권한, 개인정보 필터, Audit Log',
+                'AI 도구 관리: Claude Enterprise 등 AI 도구의 전사 도입, IaC 기반 계정·권한 관리와 사용량 관리',
               ],
             },
             {
-              label: '보안',
+              label: 'Security',
               items: [
-                '원격 MCP 게이트웨이의 인증·인가: OAuth 2.1과 외부 서비스 위임 인가',
-                'DevSecOps 추진: 소프트웨어 공급망 보안, 취약점 분류와 대응, 팀 내 보안 창구 담당',
+                'Remote MCP Gateway의 인증·인가: OAuth 2.1과 외부 서비스 위임 인가',
+                'DevSecOps 추진: Software Supply Chain Security, 취약점 분류와 대응, 팀 내 보안 창구 담당',
               ],
             },
             {
-              label: '인에이블링',
+              label: 'Enabling',
               items: [
-                '각 부문 업무 분석, AI 워크플로우·Agent 설계, 쇼케이스부터 검증·전사 확산까지 리드',
-                'Office Hours·핸즈온·가이드라인으로 엔지니어와 비엔지니어의 생성 AI 활용 지원. 사외에서는 기술 행사 발표·운영, 타사 합동 AI 활용 스터디 기획·모더레이션',
+                '각 부문 업무 분석, AI Workflow·Agent 설계, Showcase부터 검증·전사 확산까지 리드',
+                'Office Hours·Hands-on·가이드라인으로 엔지니어와 비엔지니어의 생성 AI 활용 지원. 사외에서는 기술 행사 발표·운영, 타사 합동 AI 활용 스터디 기획·모더레이션',
               ],
             },
           ],
@@ -254,7 +254,7 @@ export const ko: Dictionary = {
     },
     {
       group: '보안',
-      items: ['DevSecOps', '공급망 보안', '취약점 분류와 대응', '시크릿 유출 방지 (gitleaks)', 'OAuth 2.1', '권한 관리 (SCIM·IaC)'],
+      items: ['DevSecOps', 'Software Supply Chain Security', '취약점 분류와 대응', 'Secret 유출 방지 (gitleaks)', 'OAuth 2.1', '권한 관리 (SCIM·IaC)'],
     },
     {
       group: '인프라',

@@ -58,39 +58,39 @@ export const ja: Dictionary = {
             '全社員・全開発組織が生成AIを安全に使えるようにするための共通基盤の設計・開発・運用と、生成AIツールの導入・ガバナンス・教育を担当。',
           groups: [
             {
-              label: 'プラットフォーム',
+              label: 'Platform',
               items: [
                 '全社向けLLMゲートウェイ（Claude・OpenAI・Amazon Bedrock）の開発・運用: Claude Code・Codexのパススルー、ユーザー別のレート制限と月次利用上限、利用量・コストの可視化',
                 'リモートMCPゲートウェイの設計・開発・運用と、外部サービスとのMCP連携の拡大',
-                'freee公式OSS「freee-mcp」のメンテナー: 個人開発のツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応、OAuthのセキュリティ強化と可観測性の改善',
+                'freee公式OSS「freee-mcp」のメンテナー: 社内の開発者が作ったツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応、OAuthのセキュリティ強化と可観測性の改善',
                 '社内AIワークフロー自動化基盤（n8n）の構築・運用、Vector DBを活用したRAG・MCP向けコンテキストデータパイプラインの整備',
               ],
             },
             {
-              label: 'インフラと信頼性',
+              label: 'Infrastructure & Reliability',
               items: [
                 'AWS・Kubernetes・Terraformによるインフラ運用',
                 'OpenTelemetry・Datadogによるオブザーバビリティの整備',
-                'Product SREの活動を継続し、AI共通基盤の安定運用を担当: SLO運用と障害の予防',
+                'SLO運用や障害の予防などのProduct SRE活動',
               ],
             },
             {
-              label: 'ガバナンス',
+              label: 'Governance',
               items: [
                 '利用基準: 生成AI・LLMの利用ポリシーとガイドライン、ツールごとの利用承認基準、技術的ガードレール',
                 'データ連携: 社内データをAIやMCPにつなぐ際のアクセス権限、個人情報フィルタ、監査ログ',
-                'AIツールの管理: Claude EnterpriseなどAIツールの全社導入と、アカウント・権限・利用量の管理',
+                'AIツールの管理: Claude EnterpriseなどAIツールの全社導入、IaCによるアカウント・権限の管理と利用量の管理',
               ],
             },
             {
-              label: 'セキュリティ',
+              label: 'Security',
               items: [
                 'リモートMCPゲートウェイの認証・認可: OAuth 2.1と外部サービスへの委任認可',
                 'DevSecOpsの推進: ソフトウェアサプライチェーンセキュリティ、脆弱性のトリアージと対応、チーム内のセキュリティ窓口',
               ],
             },
             {
-              label: 'イネーブリング',
+              label: 'Enabling',
               items: [
                 '各部門の業務分析、AIワークフロー・Agentの設計、ショーケースから検証・全社展開までのリード',
                 'Office Hours、ハンズオン、ガイドラインを通じたエンジニア・非エンジニアの生成AI活用支援。社外では技術イベントでの登壇・運営、他社合同のAI活用勉強会の企画・モデレーション',
@@ -131,7 +131,7 @@ export const ja: Dictionary = {
           highlights: [
             '要件定義からQA・運用準備まで一気通貫の機能開発: メール送付履歴、Public APIの拡張、プラン別の機能制御、カスタムインポート、一括取消の非同期化など',
             'メール送付機能の不正利用対策（レート制限、ログ・アラート、認証・認可、監視）、OpenSearchの導入',
-            'Product SREとしての活動: Datadog・Bugsnagによる監視、障害の予防、DB負荷の軽減',
+            'Product SRE活動: Datadog・Bugsnagによる監視、障害の予防、DB負荷の軽減',
             '大量データとDBパフォーマンスへの対応: クエリ・インデックス・Replica DBの最適化、ID列のbigint移行、OOM・DB負荷・オンラインスキーマ変更への対応',
             'Pub/Subのイベント配信遅延と順序保証の改善、Cloud Functions第2世代への移行を含むインフラ移行、CI/CDの改善',
             'デプロイ手順書、レビュー運用、監査向けエビデンス、オンボーディングとRunbookの整備',
