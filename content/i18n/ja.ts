@@ -39,7 +39,7 @@ export const ja: Dictionary = {
     org: 'freee株式会社 CAIO Office',
     locationLine: '東京 — 韓国・大邱出身',
     about: [
-      'freee全体のAI-Native化に向けた基盤づくりとイネーブルメントを担うAIプラットフォームエンジニアです。全社向けLLMゲートウェイとリモートMCPゲートウェイの設計・開発・運用、freee公式OSS「freee-mcp」のメンテナンス、Claudeをはじめとする生成AIツールの全社導入とガバナンスを担当しています。社内AIワークフロー基盤（n8n）やRAG・MCP向けのコンテキストパイプラインも整備し、各部門の業務に合わせたAIワークフローやAgentの設計から、ハンズオンやドキュメントを通じた社内展開までをリードしています。',
+      'freee全体のAI-Native化に向けた基盤づくりとイネーブルメントを担うAIプラットフォームエンジニアです。全社向けLLMゲートウェイとリモートMCPゲートウェイの設計・開発・運用、freee公式OSS「freee-mcp」のメンテナンス、Claudeをはじめとする生成AIツールの全社導入とガバナンスを担当しています。社内AIワークフロー基盤（n8n）やRAG・MCP向けのコンテキストパイプラインも整備し、各部門の業務に合わせたAIワークフローやAgentの設計から、ハンズオンやドキュメントを通じた社内展開までをリードしています。プラットフォームの信頼性とセキュリティもあわせて担当しています。',
       'それ以前はfreeeで債権・請求書プロダクトを要件から運用まで一気通貫で開発し、その前はLIFULLで不動産情報のアーカイブデータを検索・閲覧するWebアプリケーションを開発・運用しました。さらに、生成AI・LLMを活用した不動産B2B業務効率化のPoC・MVPも企画・開発しました。プロダクトを実際に運用し、AI技術をビジネス価値として検証してきた経験が、現在のプラットフォーム業務の基盤です。機能は運用できる状態になって初めて完成する。',
     ],
   },
@@ -59,6 +59,8 @@ export const ja: Dictionary = {
             'リモートMCPゲートウェイの設計・開発・運用: OAuth 2.1と外部サービスへの委任認可、外部サービスとのMCP連携の拡大、個人情報フィルタと監査ログ、DatadogでのモニターとSLO運用',
             'freee公式OSS「freee-mcp」のメンテナー: 個人開発のツールを会社のOSSにするための法務・知的財産の調整、Streamable HTTPによるリモートMCP化、ステートレス化によるマルチPod対応、OAuthのセキュリティ強化と可観測性の改善',
             'Claudeのサンドボックス検証からEnterpriseプランまでの全社導入: ID管理と連携したアカウント同期、予算・利用量の公開と管理、Claude Code・Codex・Devinなどの利用承認基準・ガイドラインと技術的ガードレール',
+            'DevSecOpsの推進: ソフトウェア配布のサプライチェーンセキュリティ、脆弱性のトリアージと対応、チーム内のセキュリティ窓口',
+            'Product SREの活動を継続し、AI共通基盤の監視と安定運用を担当',
             '社内AIワークフロー基盤（n8n）の構築・運用、Vector DBを活用したRAG・MCP向けコンテキストデータパイプラインの整備',
             '各部門の業務分析、AIワークフロー・Agentの設計、ショーケースから検証・全社展開までのリード',
             'Office Hour、ハンズオン、ガイドラインを通じたエンジニア・非エンジニアの生成AI活用支援。社外では技術イベントでの登壇・運営、他社合同のAI活用勉強会の企画・モデレーション',
@@ -76,6 +78,7 @@ export const ja: Dictionary = {
             'GoによるローカルMCP・リモートMCPの開発と、リモートMCPのパイロット運用・文書化・展開判断',
             'AIツールの利用可否の線引きとガイドライン、エージェントのツール実行承認の仕組み、AIコードレビューの運用設計',
             '1on1・ハンズオン・導入後のフォローによる定着支援',
+            'Product SREの活動を異動後も継続し、AI開発基盤の監視と安定運用を担当',
           ],
         },
         'accounting-db': {
@@ -95,7 +98,8 @@ export const ja: Dictionary = {
             '請求書の作成・送付サービスの機能開発と運用。機能開発と運用を分けず、リリース後の監視・障害対応まで一連で担当し、一部プロジェクトではオーナー・TLを担当。',
           highlights: [
             '要件定義からQA・運用準備まで一気通貫の機能開発: メール送付履歴、Public APIの拡張、プラン別の機能制御、カスタムインポート、一括取消の非同期化など',
-            'メール送付機能の不正利用対策（レート制限、ログ・アラート、認証・認可、監視）、Datadog・Bugsnagによる監視、OpenSearchの導入',
+            'メール送付機能の不正利用対策（レート制限、ログ・アラート、認証・認可、監視）、OpenSearchの導入',
+            'Product SREとしての活動: Datadog・Bugsnagによる監視、障害の予防、DB負荷の軽減',
             '大量データとDBパフォーマンスへの対応: クエリ・インデックス・Replica DBの最適化、ID列のbigint移行、OOM・DB負荷・オンラインスキーマ変更への対応',
             'Pub/Subのイベント配信遅延と順序保証の改善、Cloud Functions第2世代への移行を含むインフラ移行、CI/CDの改善',
             'デプロイ手順書、レビュー運用、監査向けエビデンス、オンボーディングとRunbookの整備',
@@ -103,6 +107,12 @@ export const ja: Dictionary = {
           ],
         },
       },
+    },
+    xenia: {
+      company: 'Xenia',
+      position: 'AI Transformation Engineer（フリーランス）',
+      location: '',
+      summary: 'バックオフィス業務へのAI・システム導入を支援。',
     },
     lifull: {
       company: '株式会社LIFULL',
@@ -136,6 +146,8 @@ export const ja: Dictionary = {
     },
   },
   publications: {
+    'freee-ai-platform-2026':
+      'freee の AIプラットフォーム、この1年を振り返る',
     'freee-claude-enterprise-scim':
       'Claude Enterprise を全社に安全に展開するために、SCIM × IaC で権限運用を整備した話',
     'freee-ai-driven-development-report':
@@ -207,6 +219,10 @@ export const ja: Dictionary = {
     {
       group: 'プログラミング言語',
       items: ['TypeScript', 'Python', 'Go', 'Ruby', 'PHP', 'Shell'],
+    },
+    {
+      group: 'セキュリティ',
+      items: ['DevSecOps', 'サプライチェーンセキュリティ', '脆弱性のトリアージと対応', 'シークレット漏洩対策（gitleaks）', 'OAuth 2.1', '権限管理（SCIM・IaC）'],
     },
     {
       group: 'インフラ',

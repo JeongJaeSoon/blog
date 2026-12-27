@@ -86,6 +86,7 @@ export const experience: Job[] = [
       { id: 'invoicing', start: '2023-11', end: '2025-06' },
     ],
   },
+  { id: 'xenia', start: '2026-11' },
   {
     id: 'lifull',
     href: 'https://lifull.com/',
@@ -215,6 +216,14 @@ export const talks: Talk[] = [
  * approximate date on a résumé is worse than no entry.
  */
 export const publications: Publication[] = [
+  {
+    id: 'freee-ai-platform-2026',
+    originalTitle: 'freee の AIプラットフォーム、この1年を振り返る',
+    href: 'https://developers.freee.co.jp/entry/freee-ai-platform-2026',
+    outlet: 'freee Developers Hub',
+    date: '2026-12-25',
+    lang: 'ja',
+  },
   {
     id: 'freee-claude-enterprise-scim',
     originalTitle:

@@ -25,8 +25,13 @@ export type JobText = {
   company: string
   /** Résumé job title. Empty string hides the line. */
   position: string
-  /** Where the job was, translated — e.g. "Tokyo, Japan" / "도쿄, 일본". */
+  /**
+   * Where the job was, translated — e.g. "Tokyo, Japan" / "도쿄, 일본".
+   * Empty string hides the line.
+   */
   location: string
+  /** One-line description, for a job that is not broken down into roles. */
+  summary?: string
   roles?: Record<string, RoleText>
 }
 

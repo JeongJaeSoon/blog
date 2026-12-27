@@ -39,7 +39,7 @@ export const ko: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: '일본 도쿄 — 대구 출신',
     about: [
-      '전사의 AI-Native 전환을 위한 기반과 활용 문화를 만드는 AI 플랫폼 엔지니어입니다. 전사 LLM 게이트웨이와 원격 MCP 게이트웨이를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 메인테이너로서 관리하며, Claude를 비롯한 생성 AI 도구의 전사 도입과 거버넌스를 맡고 있습니다. 사내 AI 워크플로우 기반(n8n)과 RAG/MCP용 컨텍스트 파이프라인도 정비하고, 각 부문의 업무에 맞춘 AI 워크플로우·Agent 설계부터 핸즈온·문서화를 통한 사내 확산까지 리드합니다.',
+      '전사의 AI-Native 전환을 위한 기반과 활용 문화를 만드는 AI 플랫폼 엔지니어입니다. 전사 LLM 게이트웨이와 원격 MCP 게이트웨이를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 메인테이너로서 관리하며, Claude를 비롯한 생성 AI 도구의 전사 도입과 거버넌스를 맡고 있습니다. 사내 AI 워크플로우 기반(n8n)과 RAG/MCP용 컨텍스트 파이프라인도 정비하고, 각 부문의 업무에 맞춘 AI 워크플로우·Agent 설계부터 핸즈온·문서화를 통한 사내 확산까지 리드합니다. 플랫폼의 신뢰성과 보안도 함께 맡고 있습니다.',
       '그전에는 freee에서 채권·청구서 프로덕트를 엔드투엔드로 개발했고, 그보다 앞서 LIFULL에서는 부동산 데이터 검색·열람 웹 애플리케이션을 개발·운영하며 Generative AI·LLM을 활용한 B2B 업무 효율화 PoC와 MVP까지 기획·개발했습니다. 제품을 실제로 운영하고 AI 기술을 비즈니스 가치로 검증해 온 경험이 플랫폼 업무의 기반입니다. 운영할 수 없는 기능은 완성된 것이 아닙니다.',
     ],
   },
@@ -59,6 +59,8 @@ export const ko: Dictionary = {
             '원격 MCP 게이트웨이 설계·개발·운영: OAuth 2.1과 외부 서비스 위임 인가, 외부 서비스 MCP 연동 확대, 개인정보 필터와 감사 로그, Datadog 모니터·SLO 운영',
             'freee 공식 OSS「freee-mcp」메인테이너: 개인 개발 도구를 회사 OSS로 전환하기 위한 법무·지식재산 조율, Streamable HTTP 기반 원격 MCP화, 스테이트리스화를 통한 멀티 Pod 대응, OAuth 보안 강화와 관측성 개선',
             'Claude 샌드박스 검증부터 Enterprise 플랜까지 전사 도입: ID 관리와 연동한 계정 동기화, 예산·사용량 공개와 관리, Claude Code·Codex·Devin 등의 사용 승인 기준·가이드라인과 기술적 가드레일',
+            'DevSecOps 추진: 소프트웨어 배포 공급망 보안, 취약점 분류와 대응, 팀 내 보안 창구 담당',
+            'Product SRE 활동을 이어가며 AI 공통 기반의 모니터링과 안정 운영 담당',
             '사내 AI 워크플로우 기반(n8n) 구축·운영, Vector DB를 활용한 RAG/MCP용 컨텍스트 데이터 파이프라인 정비',
             '각 부문 업무 분석, AI 워크플로우·Agent 설계, 쇼케이스부터 검증·전사 확산까지 리드',
             '오피스 아워·핸즈온·가이드라인으로 엔지니어와 비엔지니어의 생성 AI 활용 지원. 사외에서는 기술 행사 발표·운영, 타사 합동 AI 활용 스터디 기획·모더레이션',
@@ -76,6 +78,7 @@ export const ko: Dictionary = {
             'Go 기반 로컬·원격 MCP 개발과 원격 MCP 파일럿 운영·문서화·확산 판단',
             'AI 도구 사용 가능 범위와 가이드라인, 에이전트 도구 실행 승인 구조, AI 코드 리뷰 운영 설계',
             '1on1·핸즈온·도입 후 팔로업을 통한 정착 지원',
+            'Product SRE 활동을 팀 이동 후에도 이어가며 AI 개발 기반의 모니터링과 안정 운영 담당',
           ],
         },
         'accounting-db': {
@@ -95,7 +98,8 @@ export const ko: Dictionary = {
             '청구서 작성·발송 서비스의 기능 개발과 운영을 맡았습니다. 기능 개발과 운영을 나누지 않고 출시 후 모니터링·장애 대응까지 담당했고, 일부 프로젝트에서는 오너·TL을 맡았습니다.',
           highlights: [
             '요건 정의부터 QA·운영 준비까지 엔드투엔드 기능 개발: 메일 발송 이력, Public API 확장, 플랜별 기능 제어, 커스텀 임포트, 일괄 취소 비동기화 등',
-            '메일 발송 기능 부정 이용 대책(레이트 리밋, 로그·알림, 인증·인가, 모니터링), Datadog·Bugsnag 모니터링, OpenSearch 도입',
+            '메일 발송 기능 부정 이용 대책(레이트 리밋, 로그·알림, 인증·인가, 모니터링), OpenSearch 도입',
+            'Product SRE 활동: Datadog·Bugsnag 모니터링, 장애 예방, DB 부하 개선',
             '대용량 데이터와 DB 성능 개선: 쿼리·인덱스·Replica DB 최적화, ID 컬럼 bigint 마이그레이션, OOM·DB 부하·온라인 스키마 변경 대응',
             'Pub/Sub 이벤트 전달 지연과 순서 보장 개선, Cloud Functions 2세대 이전을 포함한 인프라 마이그레이션, CI/CD 개선',
             '배포 절차서, 리뷰 운영, 감사용 증적, 온보딩과 런북 정비',
@@ -103,6 +107,12 @@ export const ko: Dictionary = {
           ],
         },
       },
+    },
+    xenia: {
+      company: 'Xenia',
+      position: 'AI Transformation Engineer (프리랜서)',
+      location: '',
+      summary: '백오피스 업무의 AI·시스템 도입을 지원합니다.',
     },
     lifull: {
       company: 'LIFULL 주식회사',
@@ -136,6 +146,8 @@ export const ko: Dictionary = {
     },
   },
   publications: {
+    'freee-ai-platform-2026':
+      'freee의 AI 플랫폼, 지난 1년을 돌아보며',
     'freee-claude-enterprise-scim':
       'Claude Enterprise를 전사에 안전하게 배포하기 위해 SCIM × IaC로 권한 운영을 정비한 이야기',
     'freee-ai-driven-development-report':
@@ -207,6 +219,10 @@ export const ko: Dictionary = {
     {
       group: '프로그래밍 언어',
       items: ['TypeScript', 'Python', 'Go', 'Ruby', 'PHP', 'Shell'],
+    },
+    {
+      group: '보안',
+      items: ['DevSecOps', '공급망 보안', '취약점 분류와 대응', '시크릿 유출 방지 (gitleaks)', 'OAuth 2.1', '권한 관리 (SCIM·IaC)'],
     },
     {
       group: '인프라',

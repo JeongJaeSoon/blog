@@ -162,9 +162,14 @@ function Experience({ lang, t }: { lang: Locale; t: Dictionary }) {
               {text?.position && (
                 <p className="mt-0.5 text-sm text-muted">{text.position}</p>
               )}
-              <p className="mt-0.5 font-mono text-xs text-faint">
-                {text?.location}
-              </p>
+              {text?.location && (
+                <p className="mt-0.5 font-mono text-xs text-faint">
+                  {text.location}
+                </p>
+              )}
+              {text?.summary && (
+                <p className="mt-2 text-sm text-muted">{text.summary}</p>
+              )}
 
               {job.roles && (
                 <div className="mt-4 space-y-5 border-l border-line pl-5">

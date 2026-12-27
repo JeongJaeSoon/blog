@@ -39,7 +39,7 @@ export const en: Dictionary = {
     org: 'CAIO Office, freee K.K.',
     locationLine: 'Tokyo, Japan — from Daegu, Korea',
     about: [
-      'I build the foundation and enablement for freee’s company-wide transition to an AI-native organisation. I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
+      'I build the foundation and enablement for freee’s company-wide transition to an AI-native organisation. I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools such as Claude. I also run the internal AI workflow platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation. The reliability and security of these platforms are part of my role as well.',
       'Before that, I delivered the receivables and invoicing product at freee end to end. Earlier at LIFULL, I built and operated a web application for searching and viewing archived real-estate listing data, then led PoCs and MVPs applying generative AI and LLMs to improve B2B real-estate operations. That experience of operating real products and validating AI against business value is the foundation I bring to platform work. A feature is not done until it is operable.',
     ],
   },
@@ -59,6 +59,8 @@ export const en: Dictionary = {
             'Remote MCP gateway: OAuth 2.1 and delegated authorization to external services, wider MCP integration with external services, PII filtering and audit logs, and Datadog monitors and SLOs',
             'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a personal tool into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
             'Company-wide Claude rollout from sandbox trial to the Enterprise plan: account sync with identity management, published per-channel budgets and usage, and approval criteria, guidelines, and technical guardrails for tools such as Claude Code, Codex, and Devin',
+            'DevSecOps: supply-chain security for software distribution, vulnerability triage and response, and security point of contact within the team',
+            'Continued Product SRE work, covering monitoring and stable operation of the shared AI platform',
             'Built and operate the internal AI workflow platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
             'Department discovery, AI workflow and agent design, and leadership from showcase through validation and company-wide rollout',
             'Office hours, hands-on sessions, and guidelines for engineers and non-engineers; outside the company, talks and event organising, and a cross-company AI study group',
@@ -76,6 +78,7 @@ export const en: Dictionary = {
             'Local and remote MCP in Go, with the remote MCP pilot, documentation, and the rollout decision',
             'Rules on which AI tools may be used, approval of agent tool execution, and the operating design for AI code review',
             '1:1 support, hands-on sessions, and rollout follow-up',
+            'Continued Product SRE work after moving teams, covering monitoring and stable operation of the AI development platform',
           ],
         },
         'accounting-db': {
@@ -95,7 +98,8 @@ export const en: Dictionary = {
             'Built and ran the invoice creation and delivery service, owning features from release through monitoring and incident response; project owner and TL on some projects.',
           highlights: [
             'Feature delivery end to end, from requirements through QA and operational readiness: email delivery history, Public API extensions, plan-based feature gating, custom import, and asynchronous bulk cancellation',
-            'Countermeasures against abuse of email delivery (rate limits, logging and alerts, authentication and authorization, monitoring), monitoring with Datadog and Bugsnag, and introducing OpenSearch',
+            'Countermeasures against abuse of email delivery (rate limits, logging and alerts, authentication and authorization, monitoring), and introducing OpenSearch',
+            'Product SRE work: monitoring with Datadog and Bugsnag, incident prevention, and reducing DB load',
             'Large-volume data and DB performance work: query, indexing, and replica-DB optimization, migrating ID columns to bigint, and handling OOM, DB load, and online schema changes',
             'Improved Pub/Sub event latency and ordering, infrastructure migration including Cloud Functions 2nd gen, and CI/CD improvements',
             'Deployment runbooks, review practices, audit evidence, onboarding, and runbooks so the team could run what it shipped',
@@ -103,6 +107,12 @@ export const en: Dictionary = {
           ],
         },
       },
+    },
+    xenia: {
+      company: 'Xenia',
+      position: 'AI Transformation Engineer (Freelance)',
+      location: '',
+      summary: 'Supports the adoption of AI and systems in back-office work.',
     },
     lifull: {
       company: 'LIFULL Co., Ltd.',
@@ -136,6 +146,8 @@ export const en: Dictionary = {
     },
   },
   publications: {
+    'freee-ai-platform-2026':
+      'freee\'s AI platform: looking back on the past year',
     'freee-claude-enterprise-scim':
       'Rolling out Claude Enterprise company-wide: permission operations with SCIM and IaC',
     'freee-ai-driven-development-report':
@@ -207,6 +219,10 @@ export const en: Dictionary = {
     {
       group: 'Languages',
       items: ['TypeScript', 'Python', 'Go', 'Ruby', 'PHP', 'Shell'],
+    },
+    {
+      group: 'Security',
+      items: ['DevSecOps', 'Supply-chain security', 'Vulnerability triage & response', 'Secret-leak prevention (gitleaks)', 'OAuth 2.1', 'Access management (SCIM, IaC)'],
     },
     {
       group: 'Infrastructure',
