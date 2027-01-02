@@ -51,6 +51,18 @@ export const ja: Dictionary = {
       position: 'シニアAIプラットフォームエンジニア、テックリード — CAIO Office',
       location: '東京',
       roles: {
+        'core-ai-platform': {
+          title: 'Core AI Platform',
+          position: 'シニアAIプラットフォームエンジニア、テックリード',
+          summary:
+            'AIエージェントが人と並んで働く環境を目指し、AIプラットフォームの中核となる基盤技術の開発と新技術の探索をリードしています。',
+          highlights: [
+            'Agent Platform: AIエージェントに安心して仕事を任せられる実行基盤の設計と検証',
+            'Policy & Guardrail: アクセス権限の制御、セキュリティ、オブザーバビリティの設計',
+            'Exploration: 新しいAI技術を自ら実装し、PoCから運用レベルまで検証',
+            'Enabling: 検証した技術の利用ガイドと共有の仕組みを整え、全社での活用へ展開',
+          ],
+        },
         'ai-platform': {
           title: 'AI Platform Engineering',
           position: 'シニアAIプラットフォームエンジニア、テックリード',
