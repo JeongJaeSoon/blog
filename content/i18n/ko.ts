@@ -40,9 +40,9 @@ export const ko: Dictionary = {
     locationLine: '일본 도쿄 — 대구 출신',
     about: [
       '2,300명이 넘는 규모의 기업 freee에서 전사 AI Platform을 만드는 Tech Lead입니다. 엔지니어부터 영업, 고객 지원, 인사까지 누구나 AI Agent에 안심하고 일을 맡길 수 있도록 Platform, Infrastructure, Governance, Security를 맡고, 각 팀의 업무 개선을 돕는 Enabling도 하고 있습니다.',
-      '전사 LLM Gateway와 Remote MCP Gateway를 설계·개발·운영하고, freee 공식 OSS「freee-mcp」를 Maintainer로서 관리하며, 생성 AI 도구의 전사 도입과 Governance를 맡고 있습니다. 사내 AI Workflow Automation 기반(n8n)과 RAG/MCP용 Context Pipeline도 정비하고, 각 부문의 업무에 맞춘 AI Workflow·Agent 설계부터 Hands-on·문서화를 통한 사내 확산까지 리드합니다.',
+      '지금은 Core AI Platform 팀에서 AI Agent가 사람과 나란히 일하는 환경을 목표로, Agent Runtime과 Policy·Guardrail, Observability를 설계하고 새 AI 기술을 검증해 전사 활용으로 넓히고 있습니다. freee 공식 OSS「freee-mcp」의 Maintainer도 맡고 있습니다.',
+      '2026년에는 AI Platform Engineering 팀에서 전사 LLM Gateway와 Remote MCP Gateway를 설계·개발·운영하고, 생성 AI 도구의 전사 도입과 Governance를 이끌었습니다. 사내 AI Workflow Automation 기반(n8n)과 RAG/MCP용 Context Pipeline을 정비하고, 각 부문의 업무에 맞춘 AI Workflow·Agent 설계부터 Hands-on·문서화를 통한 사내 확산까지 리드했습니다.',
       '그전에는 freee에서 채권·청구서 프로덕트를 End-to-End로 개발했고, 그보다 앞서 LIFULL에서는 부동산 데이터 검색·열람 웹 애플리케이션을 개발·운영하며 Generative AI·LLM을 활용한 B2B 업무 효율화 PoC와 MVP까지 기획·개발했습니다. 제품을 실제로 운영하고 AI 기술을 비즈니스 가치로 검증해 온 경험이 Platform 업무의 기반입니다. 운영할 수 없는 기능은 완성된 것이 아닙니다.',
-      '앞으로는 AI Agent가 사람과 나란히 일하는 환경을 목표로, Agent Runtime과 Policy·Guardrail, Observability에 집중합니다.',
     ],
   },
   experience: {

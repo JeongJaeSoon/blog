@@ -40,9 +40,9 @@ export const en: Dictionary = {
     locationLine: 'Tokyo, Japan — from Daegu, Korea',
     about: [
       'I am a tech lead building the company-wide AI platform at freee, a company of more than 2,300 employees. I work on the platform, infrastructure, governance, and security that let anyone, from engineering to sales, customer support, and HR, hand work to AI agents with confidence. I also work on enablement, helping each team improve its work.',
-      'I design, build, and operate the company-wide LLM gateway and remote MCP gateway, maintain freee’s official open-source MCP server, freee-mcp, and lead the company-wide adoption and governance of generative AI tools. I also run the internal AI workflow automation platform (n8n) and context pipelines for RAG/MCP, and work with each department to design AI workflows and agents, then spread what works through hands-on sessions and documentation.',
+      'I now work on the Core AI Platform team, designing the agent runtime, policies and guardrails, and observability so that AI agents can work side by side with people, and evaluating new AI technology and bringing it into use across the company. I also maintain freee’s official open-source MCP server, freee-mcp.',
+      'In 2026, on the AI Platform Engineering team, I designed, built, and operated the company-wide LLM gateway and remote MCP gateway, and led the company-wide adoption and governance of generative AI tools. I also set up the internal AI workflow automation platform (n8n) and context pipelines for RAG/MCP, and worked with each department from designing AI workflows and agents to spreading what worked through hands-on sessions and documentation.',
       'Before that, I delivered the receivables and invoicing product at freee end to end. Earlier at LIFULL, I built and operated a web application for searching and viewing archived real-estate listing data, then led PoCs and MVPs applying generative AI and LLMs to improve B2B real-estate operations. That experience of operating real products and validating AI against business value is the foundation I bring to platform work. A feature is not done until it is operable.',
-      'Next, I am focusing on the agent runtime, policies and guardrails, and observability, so that AI agents can work side by side with people.',
     ],
   },
   experience: {
