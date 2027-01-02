@@ -75,7 +75,7 @@ export const en: Dictionary = {
                 'Company-wide LLM gateway (Claude, OpenAI, Amazon Bedrock): Claude Code and Codex pass-through, per-user rate limits and monthly caps, and usage and cost dashboards',
                 'Remote MCP gateway, with wider MCP integration with external services',
                 'Maintainer of freee’s official open-source freee-mcp: worked through legal and IP steps to turn a tool built by an in-house developer into company OSS, then added Streamable HTTP remote MCP and stateless multi-pod support, and hardened OAuth security and observability',
-                'Built and operate the internal AI workflow automation platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
+                'Built and operated the internal AI workflow automation platform (n8n), plus context data pipelines with vector databases for RAG and MCP',
               ],
             },
             {
