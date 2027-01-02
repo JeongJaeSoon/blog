@@ -51,11 +51,23 @@ export const ko: Dictionary = {
       position: 'Senior AI Platform Engineer, Tech Lead — CAIO Office',
       location: '일본 도쿄',
       roles: {
+        'core-ai-platform': {
+          title: 'Core AI Platform',
+          position: 'Senior AI Platform Engineer, Tech Lead',
+          summary:
+            'AI Agent가 사람과 나란히 일하는 환경을 목표로, AI Platform의 핵심 기반 기술 개발과 신기술 탐색을 리드하고 있습니다.',
+          highlights: [
+            'Agent Platform: AI Agent에 일을 안심하고 맡길 수 있는 Agent Runtime 설계와 검증',
+            'Policy & Guardrail: 접근 권한 제어, 보안, Observability 설계',
+            'Exploration: 새 AI 기술을 직접 구현해 PoC부터 운영 수준까지 검증',
+            'Enabling: 검증한 기술의 사용 안내와 공유 체계를 마련해 전사 활용으로 확산',
+          ],
+        },
         'ai-platform': {
           title: 'AI Platform Engineering',
           position: 'Senior AI Platform Engineer, Tech Lead',
           summary:
-            '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·Governance·교육을 맡고 있습니다.',
+            '전 직원과 모든 개발 조직이 생성 AI를 안전하게 쓸 수 있도록 공통 기반을 설계·개발·운영하고, 생성 AI 도구의 도입·Governance·교육을 맡았습니다.',
           groups: [
             {
               label: 'Platform',

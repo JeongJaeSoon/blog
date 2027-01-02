@@ -80,7 +80,8 @@ export const experience: Job[] = [
     href: 'https://corp.freee.co.jp/',
     start: '2023-11',
     roles: [
-      { id: 'ai-platform', start: '2026-01' },
+      { id: 'core-ai-platform', start: '2027-01' },
+      { id: 'ai-platform', start: '2026-01', end: '2026-12' },
       { id: 'ai-driven-dev', start: '2025-07', end: '2025-12' },
       { id: 'accounting-db', start: '2024-07', end: '2025-06' },
       { id: 'invoicing', start: '2023-11', end: '2025-06' },

@@ -51,11 +51,23 @@ export const en: Dictionary = {
       position: 'Senior AI Platform Engineer, Tech Lead — CAIO Office',
       location: 'Tokyo, Japan',
       roles: {
+        'core-ai-platform': {
+          title: 'Core AI Platform',
+          position: 'Senior AI Platform Engineer, Tech Lead',
+          summary:
+            'I lead the development of core technologies for our AI platform and the exploration of new technology, working toward an environment where AI agents work side by side with people.',
+          highlights: [
+            'Agent platform: Design and validation of an agent runtime that people can trust with their work',
+            'Policy and guardrails: Design of access control, security, and observability',
+            'Exploration: Hands-on evaluation of new AI technology, from PoC to production level',
+            'Enablement: Guides and sharing practices that bring proven technology to the whole company',
+          ],
+        },
         'ai-platform': {
           title: 'AI Platform Engineering',
           position: 'Senior AI Platform Engineer, Tech Lead',
           summary:
-            'Designs, builds, and operates the shared foundation that lets every employee and every development team use generative AI safely, and leads tool adoption, governance, and education.',
+            'Designed, built, and operated the shared foundation that let every employee and every development team use generative AI safely, and led tool adoption, governance, and education.',
           groups: [
             {
               label: 'Platform',
